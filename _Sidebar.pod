@@ -1,5 +1,6 @@
 =begin html
 
+<h2>Arborescence des classes</h2>
 -jlppc<br/>
 &nbsp;&nbsp;&nbsp;-regimys<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-objects<br/>
