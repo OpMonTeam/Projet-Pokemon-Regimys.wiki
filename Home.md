@@ -21,7 +21,7 @@ Comme dit plus haut, ce wiki sert surtout de Javadoc. Il y aura une page par cla
 
 Si vous ne savez pas utiliser Git, c'est le moment d'apprendre. Désolé, mais je fonctionne exclusivement sur Git. Vous pouvez cloner le dépot ici:
 
-$ git clone https://jlppc@bitbucket.org/jlppc/regimys.git
+$ git clone https://github.com/jlppc/Projet-Pokemon-Regimys.git
 
 ## Je peux modifier le code comme je veux?
 
