@@ -7,9 +7,9 @@ Jlppc, créateur du projet Regimys.
 ## Arborescence des classes
 
 jlppc  
-	regimys  
-		objects  
-			[Attaque](https://bitbucket.org/jlppc/regimys/wiki/Attaque)  
+___    regimys  
+___        objects  
+___            [Attaque](https://bitbucket.org/jlppc/regimys/wiki/Attaque)  
 
 La suite de cette page est une sorte de F.A.Q
 
