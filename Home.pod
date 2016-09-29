@@ -2,7 +2,7 @@
 
 <h1>Bienvenue sur le Projet Regimys</h1>
 
-<strong>Le code source n'est pas encore en ligne, il le sera dès que j'aurai réglé quelques détails. Comptez le voir d'ici décembre GRAND GRAND MAX</strong> <br/>
+<strong>Le code source n'est pas encore en ligne, il le sera dès que j'aurai réglé quelques détails. Comptez le voir d'ici décembre GRAND GRAND MAX. Mais par contre, vous pouvez consulter les pages de ce wiki qui traiteront du code source.</strong> <br/>
 Regimys est un projet de fan-game pokémon débuté en septembre 2016 et imaginé en 2012. Ce fan-game est totalement open-source, ce qui permet aux plus grands fans de venir realiser leurs rêves les plus fous! Vous pouvez ajouter des pokémon, des attaques, des talents, et autres! Ce wiki sert plus d'une javadoc que d'un guide du jeu, mais après chacun pourra le modifier! Sur ce, bonne visite!<br/>
 <br/>
 Jlppc, créateur du projet Regimys. <br/>
