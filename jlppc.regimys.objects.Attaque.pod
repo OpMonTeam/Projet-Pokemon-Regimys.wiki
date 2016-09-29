@@ -1,0 +1,14 @@
+=begin html
+
+<h1>Classe Attaque</h1>
+Cette classe définit une attaque.
+
+<h2>Description</h2>
+Contient toutes les données permettant de creer une attaque.<br/>
+Auteur : Jlppc<br/>
+
+<h2>Variables</h2>
+
+<code>protected String nom</code> : Contient le nom de l'attaque<br/>
+<code>protected int puissance</code> : Determine la puissance de l'attaque<br/>
+<code>protected short precision</code> : Determine la précision de l'attaque (Ne me demandez pas pourquoi c'est un short)<br/>
