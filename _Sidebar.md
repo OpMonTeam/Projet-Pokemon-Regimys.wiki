@@ -1,3 +1,0 @@
-
-***
-* jlppc* regimys* objects* Attaque 
