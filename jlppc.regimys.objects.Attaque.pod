@@ -12,4 +12,19 @@ Auteur : Jlppc<br/>
 <code>protected String nom</code> : Contient le nom de l'attaque<br/>
 <code>protected int puissance</code> : Determine la puissance de l'attaque<br/>
 <code>protected short precision</code> : Determine la précision de l'attaque (Ne me demandez pas pourquoi c'est un short)<br/>
-<code>protected <a title="Lien inactif" href="about:blank">Type</a> type</code> : Le type de l'attaque
+<code>protected Type type</code> : Le type de l'attaque<br/>
+<code>protected boolean special</code> : Spécifie si l'attaque est une attaque spéciale (true) ou physique (false)<br/>
+<code>protected boolean status</code> : Spécifie si l'attaque est une attaque de status (true). L'effet est de faire en sorte que si cette variable est true, le programme n'effectue pas le calcul des dégats.<br/>
+<code>protected int part = 0</code> : Variable permettant de savoir la partie de l'attaque, dans le cas des attaques a plusieurs tours<br/>
+<code>protected int pp</code> : Contient les pp actuels de l'attaque.<br/>
+<code>protected int ppMax</code> : Contient les pp Max de l'attaque<br/>
+<code>protected int chanceDeCoups = 16</code> : Contient les chances de coup critiques. Le calcul est de 1/chanceDeCoups (Dans le cas par défaut 1/16)<br/>
+<code>protected boolean rateJamais</code> : Si l'attaque ne rate jamais (comme onde de choc). Si une attaque de status ne rate jamais, elle ne sera pas affectée par les inefficacités de type, puisqu'elle sera comptée comme une attaque affectant le lançeur.<br/>
+<code>protected int pvPerdus</code> : Contient les PV perdus lors de la dernière attaque. Cette variable permet a cette statistique d'être accessible depuis d'autres methodes.
+
+<h2>Methodes</h2>
+<h3>Constructeur</h3>
+<code>protected Attaque(String nom, int puissance, Type type, int precision, boolean special, boolean status, int chanceDeCoups, boolean rateJamais, int ppMax)</code> : Construit une Attaque. Est protected car elle ne doit être utilisée que par des sous-classes avec <code>super();</code>
+<h3></h3>
+Page non terminée a partir d'ici<br/>
+<code>protected</code>
