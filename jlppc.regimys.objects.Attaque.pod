@@ -1,6 +1,7 @@
 =begin html
 
-<h1>Classe Attaque</h1>
+<h1>Classe abstraite Attaque</h1>
+<code>public abstract class Attaque extends jlppc.regimys.objects.Typedef</code><br/>
 Cette classe définit une attaque.
 
 <h2>Description</h2>
