@@ -3,6 +3,8 @@
 <h2>Arborescence des classes</h2>
 -jlppc<br/>
 &nbsp;&nbsp;&nbsp;-regimys<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-enums<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.enums.Caractere">Caractere</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-objects<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Attaque">Attaque</a><br/>
 
