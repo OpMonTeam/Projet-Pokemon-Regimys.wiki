@@ -1,0 +1,43 @@
+=begin html
+
+<h1>Enumeration Caractere</h1>
+<code>public enum Caractere</code><br/>
+Cette énumeration contient tous les caractères accessibles aux Pokémons.
+<h2>Sous-énumeration</h2>
+<code>public enum Stats</code><br/>
+Cette énumeration contient la liste des statistiques pouvant être augmentées ou baissées par les caractères.
+<h3>Liste des entrées</h3>
+<code>ATK, DEF, DEFSPE, ATKSPE, VIT, RIEN;</code>
+<h2>Variables</h2>
+<ul><li>(package)<code> Stats malus</code> : Le malus apporté par le caractère</li>
+<li>(package)<code> Stats bonus</code> : Le bonus apporté par le caractère</li>
+</ul>
+<h2>Constructeur</h2>
+<code>private Caractere(Stats bonus, Stats malus)</code> : Pour les noms des arguments, se référer aux variables du même nom.
+<h2>Liste des entrées</h2>
+<code>
+	ASSURE(Stats.DEF, Stats.ATK),<br/> 
+	BIZARRE(Stats.RIEN, Stats.RIEN),<br/> 
+	BRAVE(Stats.ATK, Stats.VIT),<br/> 
+	CALME(Stats.DEFSPE, Stats.ATK),<br/> 
+	DISCRET(Stats.ATKSPE, Stats.VIT),<br/> 
+	DOCILE(Stats.RIEN, Stats.RIEN),<br/> 
+	DOUX(Stats.ATKSPE, Stats.DEF),<br/> 
+	FOUFOU(Stats.ATKSPE, Stats.DEFSPE),<br/> 
+	GENTIL(Stats.DEFSPE, Stats.DEF),<br/> 
+	HARDI(Stats.RIEN, Stats.RIEN),<br/> 
+	JOVIAL(Stats.VIT, Stats.ATKSPE),<br/> 
+	LACHE(Stats.DEF, Stats.DEFSPE),<br/> 
+	MALIN(Stats.DEF, Stats.ATKSPE),<br/> 
+	MALPOLI(Stats.DEFSPE, Stats.VIT),<br/> 
+	MAUVAIS(Stats.ATK, Stats.DEFSPE),<br/> 
+	MODESTE(Stats.ATKSPE, Stats.ATK),<br/> 
+	NAIF(Stats.VIT, Stats.DEFSPE),<br/> 
+	PRESSE(Stats.VIT, Stats.DEF),<br/> 
+	PRUDENT(Stats.DEFSPE, Stats.ATKSPE),<br/> 
+	PUDIQUE(Stats.RIEN, Stats.RIEN),<br/> 
+	RELAX(Stats.DEF, Stats.VIT),<br/> 
+	RIGIDE(Stats.ATK, Stats.ATKSPE),<br/> 
+	SERIEUX(Stats.RIEN, Stats.RIEN),<br/> 
+	SOLO(Stats.ATK, Stats.DEF),<br/> 
+	TIMIDE(Stats.VIT, Stats.ATK);</code><br/>
