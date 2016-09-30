@@ -1,0 +1,19 @@
+=begin html
+
+<h1>Classe Espece</h1>
+<code>public final class Espece</code><br/>
+Cette classe contient la definission d'une Espece de pokemon.
+
+<h2>Variables</h2>
+<ul>
+<li><code>protected final String surnom</code> : Le nom de l'espèce. J'ai fait une erreur en l'appelant surnom, mais du coup c'est resté.</li>
+<li><code>protected int numeroPokedex</code> : Le numéro de pokedex du Pokemon</li>
+<li><code>protected Espece evolution</code> : L'espèce en quoi évolue le pokemon.</li>
+<li><code>protected int niveauEvolution</code> : La niveau auquel le pokemon évolue</li>
+<li><code>protected int maniereEvolution</code> : La manière d'evoluer du Pokemon. Peut prendre la valeur des variables statiques suivantes :<ul>
+<li><code>public static final int EVOLUTION_BY_LEVEL = 0</code> : Si pokemon évolue en montant de niveau</li>
+<li><code>public static final int EVOLUTION_BY_OBJECT = 1</code> : Si le pokemon évolue par un objet</li>
+<li><code>public static final int EVOLUTION_BY_LOVE = 2</code> : Si le pokemon évolue en montant de niveau avec l'amour assez haut.</li>
+D'autres manières arriveront par la suite<br/>
+</ul>
+<strong>Page non achevée</strong>
