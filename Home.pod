@@ -1,7 +1,8 @@
 =begin html
 
 <h1>Le mot du dev</h1>
-<strong>Le projet n'en n'est qu'a ses débuts. Il est encore en texte. Je suis pour l'instant en train d'ajouter les attaques et les pokemons. Je suis ouvert a toute personne souhaitant m'aider en améliorant le systeme de combat et/ou d'attaque.</strong>
+<strong>Le projet n'en n'est qu'a ses débuts. Il est encore en texte. Je suis pour l'instant en train d'ajouter les attaques et les pokemons. Je suis ouvert a toute personne souhaitant m'aider en améliorant le systeme de combat et/ou d'attaque.</strong><br/>
+<strong>Le wiki n'est pas encore terminé. Pour l'instant, referez-vous aux commentaires dans le programme, et n'hésitez pas a me demander des choses en cas de problème en le faisant savoir sur la page "Besoin d'aide?" du wiki</strong>
 <h1>Bienvenue sur le Projet Regimys</h1>
 Regimys est un projet de fan-game pokémon débuté en septembre 2016 et imaginé en 2012. Ce fan-game est totalement open-source, ce qui permet aux plus grands fans de venir realiser leurs rêves les plus fous! Vous pouvez ajouter des pokémon, des attaques, des talents, et autres! Ce wiki sert plus d'une javadoc que d'un guide du jeu, mais après chacun pourra le modifier! Sur ce, bonne visite!<br/>
 <br/>
