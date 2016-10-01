@@ -9,8 +9,8 @@ Cette énumeration contient la liste des statistiques pouvant être augmentées 
 <h3>Liste des entrées</h3>
 <code>ATK, DEF, DEFSPE, ATKSPE, VIT, RIEN;</code>
 <h2>Variables</h2>
-<ul><li>(package)<code> Stats malus</code> : Le malus apporté par le caractère</li>
-<li>(package)<code> Stats bonus</code> : Le bonus apporté par le caractère</li>
+<ul><li><code>public final Stats malus</code> : Le malus apporté par le caractère</li>
+<li><code>public final Stats bonus</code> : Le bonus apporté par le caractère</li>
 </ul>
 <h2>Constructeur</h2>
 <code>private Caractere(Stats bonus, Stats malus)</code> : Pour les noms des arguments, se référer aux variables du même nom.
