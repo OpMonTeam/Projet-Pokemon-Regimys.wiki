@@ -21,7 +21,8 @@ Auteur : Jlppc</p>
 <code>protected int ppMax</code> : Contient les pp Max de l'attaque<br/>
 <code>protected int chanceDeCoups = 16</code> : Contient les chances de coup critiques. Le calcul est de 1/chanceDeCoups (Dans le cas par défaut 1/16)<br/>
 <code>protected boolean rateJamais</code> : Si l'attaque ne rate jamais (comme onde de choc). Si une attaque de status ne rate jamais, elle ne sera pas affectée par les inefficacités de type, puisqu'elle sera comptée comme une attaque affectant le lançeur.<br/>
-<code>protected int pvPerdus</code> : Contient les PV perdus lors de la dernière attaque. Cette variable permet a cette statistique d'être accessible depuis d'autres methodes.</p>
+<code>protected int pvPerdus</code> : Contient les PV perdus lors de la dernière attaque. Cette variable permet a cette statistique d'être accessible depuis d'autres methodes.<br/>
+<code>protected int priorite</code> : La priorité de l'attaque</p>
 
 <h2>Methodes</h2>
 <p><h3>Constructeur</h3>
@@ -59,7 +60,7 @@ Paramètres:<ul>
 <li>def : Le pokemon qui reçoit l'attaque</li></ul>
 </ul></p>
 <h3>Getters</h3>
-<p>Des getters sont disponibles pour les variables suivantes : nom; puissance; precision; type; special; status; part; pp; ppMax; chanceDeCoups; rateJamais</p>
+<p>Des getters sont disponibles pour les variables suivantes : nom; puissance; precision; type; special; status; part; pp; ppMax; chanceDeCoups; rateJamais; priorite</p>
 <h3>Redéfinitions</h3>
 <p>Les methodes <code>hashCode</code> et <code>equals</code> sont redéfinies dans la classe Attaque.</p></p>
 <h2>Informations supplémentaires</h2>
