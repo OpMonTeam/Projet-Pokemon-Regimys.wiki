@@ -32,12 +32,13 @@ Sur ce projet, nous ne sommes que 2:<br/><ul>
 
 <h2>Ma façon de programmer</h2>
 
-Je ne vous oblige pas à la suivres, mais c'est surtout pour que vous compreniez quelques constantes de ma manière de programmer:<br/><ul>
+Je ne vous oblige pas à la suivre, mais c'est surtout pour que vous compreniez ma manière de programmer et vous permettre de lire mon code plus facilement:<br/><ul>
 <li>Les chaînes de caractères récurrentes sont enregistrées dans la classe StringKey</li>
 <li>Les getteurs retournant un booleen s'appellent le plus souvent isNomDeLaVariable et non pas getNomDeLaVariable</li>
 <li>Je trie rarement mes methodes (Je devrais)</li>
 <li>J'utilise la regle camelCase (Je ne mets pas d'underscore)</li>
 <li>Je déclare le plus souvent possible mes classes final</li>
 <li>J'ajoute l'annotation @Static du package jlppc.utils pour les classes ne contenant que des methodes ou variables statiques</li>
-<li>Je n'utilise que très rarement l'annotation SupressWarnings</li></ul>
+<li>Je n'utilise que très rarement l'annotation SupressWarnings</li>
+<li>Je n'utilise pas de setteurs de booleens. Si j'ai besoin de modifier un booleen, je le met public, car les booleens n'ont que très peu besoin d'être verifiés (Je ne met des setteurs qui si c'est vraiment necessaire dans le cas des booleens UNIQUEMENT, les autres types ont bien des setteurs)</ul>
 
