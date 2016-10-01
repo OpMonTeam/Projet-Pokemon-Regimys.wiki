@@ -4,7 +4,7 @@
 <strong>Le projet n'en n'est qu'a ses débuts. Il est encore en texte. Je suis pour l'instant en train d'ajouter les attaques et les pokemons. Je suis ouvert a toute personne souhaitant m'aider en améliorant le systeme de combat et/ou d'attaque.</strong><br/>
 <strong>Le wiki n'est pas encore terminé. Pour l'instant, referez-vous aux commentaires dans le programme, et n'hésitez pas a me demander des choses en cas de problème en le faisant savoir sur la page "F.A.Q" du wiki</strong>
 <h1>Bienvenue sur le Projet Regimys</h1>
-Regimys est un projet de fan-game pokémon débuté en septembre 2016 et imaginé en 2012. Ce fan-game est totalement open-source, ce qui permet aux plus grands fans de venir realiser leurs rêves les plus fous! Vous pouvez ajouter des pokémon, des attaques, des talents, et autres! Ce wiki sert plus d'une javadoc que d'un guide du jeu, mais après chacun pourra le modifier! Sur ce, bonne visite!<br/>
+Regimys est un projet de fan-game pokémon débuté en septembre 2016 et imaginé en 2012. Ce fan-game est totalement open-source, ce qui permet aux plus grands fans de venir realiser leurs rêves les plus fous! Vous pouvez ajouter des pokémon, des attaques, des talents, et autres! Vous n'avez qu'a me proposer vos modifications et je les ajouterai peut-être au programme. Et si vous faites beaucoup de bonnes modifications, vous deviendrez peut-être collaborateur! Ce wiki sert plus d'une javadoc que d'un guide du jeu, mais après chacun pourra le modifier! Sur ce, bonne visite!<br/>
 <br/>
 Jlppc, créateur du projet Regimys. <br/>
 
@@ -13,16 +13,6 @@ Jlppc, créateur du projet Regimys. <br/>
 <h2>A quoi sert ce wiki ?</h2>
 
 Comme dit plus haut, ce wiki sert surtout de Javadoc. Il y aura une page par classe (sauf classes récurentes comme les attaques) et autres choses que je n'ai pas encore prévues.
-
-<h2>Comment avoir le code?</h2>
-
-Si vous ne savez pas utiliser Git, c'est le moment d'apprendre. Désolé, mais je fonctionne exclusivement sur Git. Vous pouvez cloner le dépot ici:<br/>
-
-<code>$ git clone https://github.com/jlppc/Projet-Pokemon-Regimys.git</code>
-
-<h2>Je peux modifier le code comme je veux?</h2>
-
-Alors... oui et non. D'abord, il faut bien sur modifier le code dans la limite du raisonnable. Il ne faut pas que cela soit totalement inutile ou rende le jeu trop facile. Ensuite, vos modifications doivent être dans une branche séparée de Master, que je fusionnerai avec la branche principale si je trouve les modifications interessantes.
 
 <h2>Vous êtes combien?</h2>
 
