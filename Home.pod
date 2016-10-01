@@ -40,5 +40,6 @@ Je ne vous oblige pas à la suivre, mais c'est surtout pour que vous compreniez 
 <li>Je déclare le plus souvent possible mes classes final</li>
 <li>J'ajoute l'annotation @Static du package jlppc.utils pour les classes ne contenant que des methodes ou variables statiques</li>
 <li>Je n'utilise que très rarement l'annotation SupressWarnings</li>
-<li>Je n'utilise pas de setteurs de booleens. Si j'ai besoin de modifier un booleen, je le met public, car les booleens n'ont que très peu besoin d'être verifiés (Je ne met des setteurs qui si c'est vraiment necessaire dans le cas des booleens UNIQUEMENT, les autres types ont bien des setteurs)</ul>
+<li>Je n'utilise pas de setteurs de booleens. Si j'ai besoin de modifier un booleen, je le met public, car les booleens n'ont que très peu besoin d'être verifiés (Je ne met des setteurs qui si c'est vraiment necessaire dans le cas des booleens UNIQUEMENT, les autres types ont bien des setteurs)</li>
+<li>Toutes mes variables dans des enumerations sont public, mais sont final.</ul>
 
