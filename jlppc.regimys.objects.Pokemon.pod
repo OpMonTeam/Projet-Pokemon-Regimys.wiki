@@ -1,0 +1,58 @@
+=begin html
+
+<h1>Classe Pokemon</h1>
+<code>public class Pokemon</code>
+Cette classe définit un pokemon particulier, appartenant a un dresseur.
+<h2>Sous-énumeration Status</h2>
+<h3>Liste des énumerations</h3>
+<code>BRULURE, PARALYSIE, SOMMEIL, GEL, POISON, AUCUN</code>
+<h2>Variables</h2>
+Toutes les variables de statistiques, les noms sont explicites :<br/>//Les IV<br/>
+	protected int atkIV = Start.rand.nextInt(32)<br/>
+	protected int defIV = Start.rand.nextInt(32)<br/>
+	protected int atkSpeIV = Start.rand.nextInt(32)<br/>
+	protected int defSpeIV = Start.rand.nextInt(32)<br/>
+	protected int vitIV = Start.rand.nextInt(32)<br/>
+	protected int pvIV = Start.rand.nextInt(32)<br/>
+	//Les EV
+	protected int atkEV = 0<br/>
+	protected int defEV = 0<br/>
+	protected int atkSpeEV = 0<br/>
+	protected int defSpeEV = 0<br/>
+	protected int vitEV = 0<br/>
+	protected int pvEV = 0<br/>
+	//Les statistiques en general
+	protected int statATK<br/>
+	protected int statDEF<br/>
+	protected int statATKSPE<br/>
+	protected int statDEFSPE<br/>
+	protected int statVIT<br/>
+	//Les autrees stats.
+	protected int statESQ<br/>
+	protected float statPRE<br/>
+	protected int statPV<br/>
+	protected int statLove<br/>
+	//Les variables indiquant le niveau de changement.
+	public int atkChange = 0<br/>
+	public int defChange = 0<br/>
+	public int defSpeChange = 0<br/>
+	public int atkSpeChange = 0<br/>
+	public int esqChange = 0<br/>
+	public int preChange = 0<br/>
+	public int vitChange = 0<br/>
+<ul>
+<li><code>protected String surnom</code> : Le surnom du pokemon, ou, le cas échant, le nom de l'espèce</li>
+<li><code>protected int level</code> : Le niveau du pokemon</li>
+<li><code>protected Caractere caractere</code> : Le caractère du Pokemon</li>
+<li><code>protected Attaque[] attaques = new Attaque[4]</code> : Les 4 attaques du pokemon</li>
+<li><code>protected Espece espece</code> : L'espèce a laquelle appartient le pokemon</li>
+<li><code>protected int pv</code> : Les pv actuels du pokemon (pas les pv max, voir statPV)</li>
+<li><code>protected Status status = Status.AUCUN</code> : Le status actuel du pokemon</li>
+<li><code>protected Talent talent</code> : Le talent du pokemon</li>
+<li><code>protected Type type1</code> : le premier type du pokemon. Permet de pouvoir changer si des attaques sont utilisées comme conversion 2</li>
+<li><code>protected Type type2</code> : le second type du pokemon.</li>
+<li><code>protected int exp</code> : L'experience du pokemon.</li>
+<li><code>public boolean confus = false</code> : est true si le pokemon est confus</li>
+<li><code>public boolean confus = false</code> : est true si le pokemon est confus</li>
+<li><code>public boolean confus = false</code> : est true si le pokemon est confus</li>
+</ul>
