@@ -76,5 +76,5 @@ Toutes les variables de statistiques, les noms sont explicites :<br/>//Les IV<br
 Des getteurs sont disponibles pour : Toutes les variables
 <h3>Setteurs</h3>
 Des setteurs sont disponibles pour : Voir code source (flemme)
-<h3>Redefinitions<h3>
+<h3>Redefinitions</h3>
 Les methodes equals et hashCode de la classe Object sont redefinies
