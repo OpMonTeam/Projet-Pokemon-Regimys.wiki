@@ -7,5 +7,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.enums.Caractere">Caractere</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-objects<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Attaque">Attaque</a><br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Espece">Espece</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Espece">Espece</a><br/>
 
