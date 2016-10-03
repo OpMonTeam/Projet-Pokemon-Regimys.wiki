@@ -16,4 +16,21 @@ Cette classe contient la definission d'une Espece de pokemon.
 <li><code>public static final int EVOLUTION_BY_LOVE = 2</code> : Si le pokemon évolue en montant de niveau avec l'amour assez haut.</li>
 D'autres manières arriveront par la suite<br/>
 </ul>
-<strong>Page non achevée</strong>
+</li>
+<li><code>protected Type type1</code> : Le premier type de l'espèce</li>
+<li><code>protected Type type2</code> : Le second type de l'espèce</li>
+<li><code>protected HashArray[] atksByLevel</code> : Contient les attaques et leur niveau d'apprentissage correspondant. HashArray vient du package jlppc.utils que je documenterai séparement.</li>
+<li><code>protected String entreePokedex</code> : Le texte descriptif de l'espèce dans le Pokemon</li>
+<li><code>protected float poids</code> : Le poids de l'espèce</li>
+<li><code>protected float taille</code> : La taille de l'espèce</li>
+<li><code>protected Class<Attaque>[] ctCompatibles</code> : Les CT qui sont compatibles avec l'espèce</li>
+<li><code>protected final int base(Stat)</code> : Remplacer (Stat) par le diminutif de la stat. Contient les bases stats du pokemon</li>
+<li><code>protected Stats EVgiven</code> : Les EV données par cette espèce de pokemon</li>
+<li>Les variables de sprites seront documentées directement dans le code le moment venu</li>
+<h2>Methodes</h2>
+<h3>Constructeur</h3>
+<code>public Espece(int atk, int def, int atkSpe, int defSpe, int vit, int pv, String name, Type type1, Type type2)</code> : Construit un object Espèce. Pour les arguments, voir les noms des variables correspondants.
+<h3>Getteurs</h3>
+Des getteurs sont disponibles pour les variables : surnom, numeroPokedex, evolution, niveauEvolution, maniereEvolution, type1, type2, atksByLevel, entreePokedex, taille, poids, ctCompatibles, base(Stat)(Idem que la variable)
+<h3>Methodes redefinies</h3>
+Les methodes equals et hashCode de la classe Object sont redefinies. 
