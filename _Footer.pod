@@ -6,7 +6,7 @@
  <li>regimys<ul>
   <li>enums<ul>
    <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.enums.Caractere">Caractere</a></li>
-   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Type</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.enums.Type">Type</a></li>
 </ul></li>
   <li>objects<ul>
    <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Attaque">Attaque</a></li>
