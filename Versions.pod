@@ -14,4 +14,4 @@ La bêta me sert de test. Je vais continuer a ajouter des fonctionnalités et de
 <h2>Release</h2>
 Le jeu complet. Ou presque. Après les corrections de bugs de la bêta, je continuerai a ajouter des choses, comme des aventures suggerées. Ce sera le début des évènements. C'est a partir de ce moment que des pans entiers de l'histoire jusque la cachés se dévoileront. Mais, bon, comme dirait River Song : C'est pas l'heure! Bien evidemment, vous les découvrirez dans le code source, chers futurs bêta-testeurs, la liberté de vous spoiler les évenements est bien a vous, mais je vous demanderai de ne pas le spoiler aux autres. 
 <h2>La mort du jeu?</h2>
-Bien evidemment, il y a un moment ou je ne m'occuperai plus du jeu. Je vous laisserai le soin de continuer ou de l'abandonner. A vous de voir!
+Bien evidemment, il y a un moment ou je ne m'occuperai plus du jeu. Je vous laisserai le soin de continuer ou de l'abandonner. A vous de voir! La dernière version du jeu de moi sera la Release 1.99. Ensuite, a vous de voir!
