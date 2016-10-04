@@ -1,13 +1,35 @@
 =begin html
 
-<h2>Arborescence des classes</h2>
--jlppc<br/>
-&nbsp;&nbsp;&nbsp;-regimys<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-enums<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.enums.Caractere">Caractere</a><br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-objects<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Attaque">Attaque</a><br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Espece">Espece</a><br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Typedefs">Typedefs</a><br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-<a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Pokemon">Pokemon</a>
-
+<h1>Arborescence</h1>
+<ul>
+<li>jlppc<ul>
+ <li>regimys<ul>
+  <li>enums<ul>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.enums.Caractere">Caractere</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Type</a></li>
+</ul></li>
+  <li>objects<ul>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Attaque">Attaque</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Espece">Espece</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Pokemon">Pokemon</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Talent</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Typedefs">Typedefs</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">attaque</a><ul><li>Toutes les attaques</li></ul></li> 
+</ul></li>
+  <li>fight<ul>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Fight</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">NoPP</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">SameAtkPartTwo</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">EndOfTurn</a></li>
+</ul></li>
+  <li>launch<ul>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Initializer</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Start</a></li>
+</ul></li>
+  <li>util<ul>
+   <li>text<ul>
+    <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">StringKey</a></ul></li></ul></li>
+</ul></li>
+ <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">utils</a></li>
+</ul></li>
+</ul>
