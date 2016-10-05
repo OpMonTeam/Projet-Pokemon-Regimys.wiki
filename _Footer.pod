@@ -30,6 +30,6 @@
    <li>text<ul>
     <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">StringKey</a></ul></li></ul></li>
 </ul></li>
- <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">utils</a></li>
+ <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.utils">utils</a></li>
 </ul></li>
 </ul>
