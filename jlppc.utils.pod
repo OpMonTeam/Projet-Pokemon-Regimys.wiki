@@ -1,0 +1,100 @@
+=begin html
+
+<h1>jlppc.utils</h1>
+Le package <code>jlppc.utils</code> est un package de ma conception, contenant quelques utilitaires pratiques que j'utilise dans mes programmes. Voici une liste de ce qu'il contient.
+<h2>Time</h2>
+La classe Time contient des utilitaires pour récuperer le temps actuel.
+<h3><code>public final static String getTime()</code></h3>
+Cette methode renvoie l'heure actuelle sous le format "HH:mm:ss |"
+<h3><code>public final static String getDate()</code></h3>
+Cette methode retourne la date sous la forme "DD/MM/YYYY |"
+<h3><code>public final static String getPers(String format)</code></h3>
+Cette methode renvoie la date/l'heure actuelle selon le format indiqué en paramètre, compatible avec la classe SimpleDateFormat. La date finit par le caractère la chaine de caractère <code>" |"</code>
+
+<h2>Log</h2>
+Cet outil permet de creer un log facilement.
+<h3>Enumeration entry</h3>
+Cette enumeration permet de savoir le type d'entrée. Elle est affichée dans le log de la manirère suivante : "[ENTRY]". Elle permet aussi de savoir si l'entrée est une entrée d'erreur ou pas.<br/>
+Les entrées normales:<ul>
+<li>INFO</li>
+<li>SYSTEM</li>
+<li>JAVA</li>
+<li>DEBUG</li>
+<li>WARNING</li>
+<li>TOSTRING</li>
+<li>MAJ</li>
+<li>TIME</li>
+</ul>
+Les entrées d'erreur:<ul>
+<li>ERROR</li>
+<li>EXCEPTION</li>
+<li>FATAL</li>
+<li>CRASH</li>
+</ul>
+<h3>Les methodes start() et close()</h3>
+Les methodes start et close permettent de demmarer le log ou de le fermer. Si une methode pour ecrire dans le log (vois suite) est lancée mais que le log n'est pas initialisé, la methode de chargera de l'initialiser mais imprimera une exception dans System.err. Une methode close(String) est aussi disponible, permettant de choisir le nom du fichier de log, étant log.txt par défaut.<br/>
+La methode close() doit être utilisée a la fin du programme ou en cas de changement de fichier de log. Si le log n'est pas initialisé et que la methode close() est appelée, la methode lancera une exception de type UninitializedLogException. Cette methode permet de fermer le flux.
+<h3>Les methodes isStarted() et getPrintWriter()</h3>
+La methode isStarted retourne si le Log est demmaré ou non. Utile pour eviter une exception lors de l'execution de close().<br/>
+La methode getPrintWriter() retourne le printWriter du log. Cette methode permet d'utiliser ce PrintWriter pour, par exemple, inscrire des exceptions dans le log, ou écrire quelque chose de particulier sans passer pas les utilitaires.
+<h3>La methode write(String text)</h3>
+Cette methode inscrit tout simplement le texte inscrit en arguments dans le log.
+</h3>Les methodes writeT</h3>
+Il y a trois methodes writeT. La première, writeT(String text) inscrit l'heure, puis le texte passé en arguments.<br/>
+La deuxième, la methode writeT(Entry entry ,String text) permet d'inscrire, en plus de l'heure et du texte, l'entrée passée en paramètres.<br/>
+Enfin, la troisième et dernière, le methode writeT(Entry entry, FormattedString text) fait comme la deuxieme methode, mais avec un texte du type FormattedString (Voir suite).
+
+<h2>HashArray</h2>
+La classe HashArray permet de creer des tableaux multi-types. Un tableau de HashArray permet de creer des tableaux multitypes ayant en général un rapport. Le nom des HashArray est surement mal donné, et n'a surement aucun rapport avec l'utilité (a part Array) mais je trouvais ça joli ;-)<br/>
+Les HashArray permettent aussi la creation et l'utilisation de tags au lieu des ID de cases.
+<br/>Enfin, si tous les éléments du HashArray sont "serializables", le HashArray pourra être serialisé.
+<h3>Creer un HashArray</h3>
+Le constructeur du HashArray est simple : <br/>
+<code>public HashArray(Object ...objects)</code> dans le cas simple et <code>public HashArray(java.io.Serializable ...objects)</code> dans le cas d'un HashArray serialisable.
+<h3>public int search(Object toSearch)</h3>
+Cette methode permet de trouver l'ID d'un objet identique par equals() dans le HashArray.
+<h3>public String[] getTags()</h3>
+Retourne un tableau de String contenant les tags. Si une case du HashArray n'a pas de tag, la case correspondante dans le tableau de cases vaudra "null" ou null.
+<h3>toString()</h3>
+Le toString du hashArray renvoie une liste des toString de tous ses éléments + si il est serialisable.
+<h3>setTag(Integer index)</h3>
+Permet de creer un tag a l'index voulu
+<h3>Object getValue(Integer index)</h3>
+Renvoie l'objet correspondant a l'index donné
+<h3>Object getValue(String tag)</h3>
+Renvoie l'objet correspondant a l'index du tag donné
+<h3>String getTag(int index)</h3>
+Renvoie le tag associé a l'index donné en paramètres.
+<h3>Object[] getValues</h3>
+Renvoie toutes les valeurs du HashArray
+<h3>equals()</h3>
+Equals verifie juste si toutes les valeurs du HashArray sont identiques par equals et/ou hashCode
+<h3>int getIndex()</h3>
+Retourne l'index associé au tag donné
+<h3>setValue(int index, Object value)</h3>
+Permet de changer la valeur de l'objet a l'index donné
+<h3>setValue(String tag, Object value)</h3>
+Permet de changer la valeur de l'objet a l'index du tag donné
+<h3>getLength()</h3>
+Retourne la taille du HashArray
+<h3>deleteTag(String tag)</h3>
+Supprime le tag donné en paramètres
+<h3>deleteAllTags()</h3>
+Supprime tous les tags
+<h3>resetAll()</h3>
+Supprime toutes les valeurs et tags du HashArray, les remplace par null
+<h3>recycle(Object...objects) ou recycle(Serializable...objects)</h3>
+Reconstruit un nouveau HashArray dans le meme objet (permet d'eviter de creer une nouvelle variable)
+<h3>public <T> T getCastedValue(int array) ou <T> T getCastedValue(String tag)</h3>
+Meme utilité que getObject, mais caste l'objet dans le type donné
+<h3>boolean isSerialisable()</h3>
+Retourne si l'objet est serialisable
+</h3>add(Object toAdd)</h3>
+Permet d'ajouter un objet après la dernière case du tableau (comme dans un Vector)
+<h2>Comparaisons</h2>
+Permet d'éviter des lignes trops longues dans les if() ou les while() (ou les for() )
+<h3>boolean multiEgal(Object source, Object...toEqual)</h3>
+Si deux objets de la liste sont identiques, retourne true, sinon, retourne false. Cette methode verifie aussi par equals. Evite de noter : <code>if(source.equals(object1) || source.equals(object2))</code> par exemple.
+<h3>boolean andEquals(Object source, Object...toEqual)</h3>
+Si tous les objets de la liste sont identiques, retourne true, sinon, retourne false. Cette methode verifie aussi par equals. Evite de noter : <code>if(source.equals(object1) && source.equals(object2))</code> par exemple.
+<strong>Suite plus tard...</strong>
