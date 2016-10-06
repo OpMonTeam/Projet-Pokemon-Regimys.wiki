@@ -14,7 +14,7 @@
    <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Pokemon">Pokemon</a></li>
    <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Talent</a></li>
    <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.Typedefs">Typedefs</a></li>
-   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">attaque</a><ul><li>Toutes les attaques</li></ul></li> 
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/jlppc.regimys.objects.attacks">attacks</a><ul><li>Toutes les attaques</li></ul></li> 
 </ul></li>
   <li>fight<ul>
    <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Fight</a></li>
