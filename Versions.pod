@@ -1,7 +1,7 @@
 =begin html
 
 <h1>Versions</h1>
-Actuellement, le jeu est en Alpha. Je ne le note pas dans le readme, je vais expliquer toutes les étapes de ma manières de versionner.
+Actuellement, le jeu est en Alpha. Je vais expliquer sur cette page ma manière de versionner.
 <h2>Alpha</h2>
 Le jeu reste en Alpha jusqu'a ce que la ligue soit crée. La version de la fin de la creation de la ligue correspondra a la version Bêta 1.0. Les étapes de l'Alpha :<ul>
 <li>Alpha 0.01 : La première version du logiciel. La creation</li>
