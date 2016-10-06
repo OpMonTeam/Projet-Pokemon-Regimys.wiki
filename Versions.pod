@@ -7,7 +7,7 @@ Mes versions seront sous la forme suivante : x.xx<br/>
 Mais des fois, il arrive que je n'aie pas assez de version par rapport a mes espérances. Je crée donc des versions supplémentaires sous cette forme: x.xx pre x<br/>
 Exemple : A partir de la version 0.09, il se peut que j'ai encore envie de faire des versions supplémentaires. Les versions entre la 0.09 et la 0.1 seront notées 0.1 pre 1, 0.1 pre 2 ect.<br/>
 <strong><strong>Je ne creerai pas de version avec des nombres (ex : 0.010 après la 0.9) pour des raisons de calcul et de comprehension par le programme. C'est pour cela que je nomme mes versions avec un "pre".</strong></strong><br/>
-Enfin, les commits eux-mêmes sont chacuns des petites versions, que je n'afficherai pas dans le readme mais dans le programme. Cest "sous-versions" seront notées par des lettres. Exemple : 0.03b. Dans le cas de "pre" : 0.1 pre 3c.
+Enfin, les commits eux-mêmes sont chacuns des petites versions, que je n'afficherai pas dans le readme mais dans le programme. Cest "sous-versions" seront notées par des lettres. Exemple : 0.03b. Dans le cas de "pre" : 0.1 pre 3c . Ces lettres ne seront mises a jour que dans le cas de commits qui ont rapport avec le code (pas les sprites ou le ReadMe)
 <h2>Alpha</h2>
 Le jeu reste en Alpha jusqu'a ce que la ligue soit crée. La version de la fin de la creation de la ligue correspondra a la version Bêta 1.0. Les étapes de l'Alpha :<ul>
 <li>Alpha 0.01 : La première version du logiciel. La creation</li>
