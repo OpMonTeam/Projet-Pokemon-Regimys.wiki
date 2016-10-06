@@ -97,4 +97,31 @@ Permet d'éviter des lignes trops longues dans les if() ou les while() (ou les f
 Si deux objets de la liste sont identiques, retourne true, sinon, retourne false. Cette methode verifie aussi par equals. Evite de noter : <code>if(source.equals(object1) || source.equals(object2))</code> par exemple.
 <h3>boolean andEquals(Object source, Object...toEqual)</h3>
 Si tous les objets de la liste sont identiques, retourne true, sinon, retourne false. Cette methode verifie aussi par equals. Evite de noter : <code>if(source.equals(object1) && source.equals(object2))</code> par exemple.
-<strong>Suite plus tard...</strong>
+<h2>FormattedString</h2>
+FormattedString est une classe permettant de creer des chaines de caractères avec des Objets.
+<h3>Constructeur</h3>
+Le constructeur est simple : <code>public FormattedString(String str,Object...objects)</code><br</>
+str correspond a la chaine de caractère et objects le tableau d'objets a mettre dans la chaine.
+<h3>Comment ça marche?</h3>
+Tous les %o dans la chaine de caractère seront remplacés par le retour de la methode toString de l'objet donné, dans l'ordre. Exemple : ("%o a gagné %o de points d'exp.", pikachu.getSurnom(), 12) donne "Pikachu a gagné 12" si le nom du pokémon est Pikachu. Autre exemple, ou l'objet panel est un objet de type JPanel : ("Le panel défini par %o a été deplacé en (%o;%o)", panel, 3, 10) donne "Le panel défini par [letostringdujpanel] a été déplacé en (3;10)".
+<h3>toString</h3>
+Pour récuperer la chaine de caractère transformée, il suffit d'appeler toString()
+<h3>Object[] getObjects()</h3>
+Retourne les objets donnés dans la chaine, dans l'ordre.
+<h3>outPrintln, errPrintln, ouPrint</h3>
+Ces methodes remplacent System.out.println / System.err.println et System.out.print . Elles prennent comme arguments la chaine de caractère et les objets qui la compose. Elles peuvent aussi prendre l'objet directement. Ces methodes sont statiques.
+<h3>format(String str, Object...objects</h3>
+Cette methode statique crée juste un nouveau FormattedString
+<h3>getOriginalValue()</h3>
+Retourne la chaine de caractère avec les %o, non transformée.
+<h2>FileUtils</h2>
+Cette classe contient des utilitaires pour la gestion de fichiers
+<h3>BufferedInputStream connectToFile(URL url)</h3>
+Retourne le BufferedInputStream du fichier accedé grace a l'URL donné.
+<h3>String ReadFile(BufferedInputStream | FileReader toRead)</h3>
+Lit un fichier a partir du BufferedInputStream ou du FileReader donné et renvoie la chaine de caractère lue.
+<h3>download(URL source, File cible)</h3>
+Copie un fichier a partir de l'URL source, et l'enregistre dans le fichier cible.
+<h3>File[] unzip(String pathToZip)</h3>
+Dezippe un fichier dont l'addresse est passée en paramètre et retourne tous les fichiers extraits.
+<br/><strong>Si vous avez des questions sur jlppc.utils, n'hésitez pas a les poser dans la F.A.Q.!</strong>
