@@ -4,7 +4,7 @@
 Les objets Throwables de ce programme ne sont pas forcement des exceptions. Ces objets permettent d'envoyer des signaux vers l'objet parent au lieu d'utiliser un <code>return</code>. Cela me permet d'identifier plus facilement les instructions qui doivent être lancées. Voila la liste des objets Throwable du programme qui ne sont pas des Exceptions.
 <h2>EndOfTurn</h2>
 Ce signal est lancé si le tour doit être terminé. Dès que ce signal est reçu par la methode fight, alors le tour est terminé et c'est au pokemon suivant. Utile dans le cas des attaques a deux tours comme Vol, ou dans le cas des attaques qui doivent verifier une condition avant de s'executer.
-</h2>SameAtkPartTwo</h2>
+<h2>SameAtkPartTwo</h2>
 Hérite de EndOfTurn. Ce signal permet, en plus de terminer le tour, de signaler que l'attaque qui doit être utilisée au prochain tour doit être la même attaque que le tour précédent.
-</h2>NoPP</h2>
+<h2>NoPP</h2>
 Ce signal est lancé par la methode attack d'une Attaque. Elle signale si l'attaque n'a plus de PP. Est devenue un peu inutile depuis la refonte du systeme de combat, mais je la garde, on ne sais jamais.
