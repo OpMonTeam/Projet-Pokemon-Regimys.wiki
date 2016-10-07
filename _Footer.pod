@@ -1,5 +1,6 @@
 =begin html
 
+<h1><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki">Accueil</a></h1>
 <h1>Arborescence</h1>
 <ul>
 <li>jlppc<ul>
@@ -18,9 +19,9 @@
 </ul></li>
   <li>fight<ul>
    <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Fight</a></li>
-   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">NoPP</a></li>
-   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">SameAtkPartTwo</a></li>
-   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">EndOfTurn</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/Objets-Throwables#nopp">NoPP</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/Objets-Throwables#sameatkparttwo">SameAtkPartTwo</a></li>
+   <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/Objets-Throwables#endofturn">EndOfTurn</a></li>
 </ul></li>
   <li>launch<ul>
    <li><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/404">Initializer</a></li>
