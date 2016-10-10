@@ -1,4 +1,4 @@
 # Diagramme UML
-J'ai crée un petit diagramme en UML, un peu brouillon. Le voici:
+J'ai crée une représentation du code en UML, un peu brouillon et non terminé. Le voici:
 
 ![Diagramme UML](https://github.com/jlppc/Projet-Pokemon-Regimys/blob/master/Diagrammedeclasses.png)
