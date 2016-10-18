@@ -22,7 +22,7 @@ Comme dit plus haut, ce wiki sert surtout de Javadoc. Il y aura une page par cla
 
 Sur ce projet, nous ne sommes que 2:<br/><ul>
 <li>Moi, Jlppc, je m'occupe de la musique, de l'histoire et de la programmation.</li>
-<li>Mon coequipier, qui n'a pas encore trouvé de pseudo, s'occupe de tous les graphismes hors nintendo.</li></ul>
+<li>Mon coequipier, navet56, s'occupe de tous les graphismes hors nintendo.</li></ul>
 
 <h2>Ma façon de programmer</h2>
 
