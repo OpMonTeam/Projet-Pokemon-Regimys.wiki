@@ -5,7 +5,6 @@ Regimys est un projet de fan-game pokémon débuté en septembre 2016 et imagin�
 <br/>
 Jlppc, créateur du projet Regimys. <br/>
 <br/>
-Il manque un fichier que je rajouterai sous peu, c'est jlppc.utils.jar. C'est un petit fichier .jar contenant plein d'utilitaires. Vous pourrez le trouver en cliquant sur <a href="http://www.mediafire.com/download/ou66r5s1j2yuyk6/jlppc.utils.jar">CE LIEN</a>, mais je ne sais pas si il est a sa dernière version.<br/><br/>
 
 <strong>La suite de cette page contient des questions que vous pourriez vous poser, et leurs réponses.</strong>
 
