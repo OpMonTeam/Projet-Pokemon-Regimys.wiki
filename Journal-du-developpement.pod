@@ -1,0 +1,11 @@
+=begin html
+
+<h1>Journal du developpement</h1>
+A partir d'aujourd'hui, 20/10/2016, il y aura un journal de développement dans la mesure du possible pour résumer les actions de la journée.
+<h2>Entrées du journal</h2>
+<h3>10 Octobre 2016</h3>
+<ul><li>Ajout du journal de developpement</li>
+<li>Ajout de beaucoup d'attaques</li>
+<li>Ajout des noms de ville sur la carte de Regimys</li>
+<li>Ajout de sprites du Personnage Principal</li>
+</ul>
