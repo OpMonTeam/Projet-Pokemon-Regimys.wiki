@@ -7,6 +7,6 @@ A partir d'aujourd'hui, 20/10/2016, il y aura un journal de développement dans 
 <ul><li>Ajout du journal de developpement</li>
 <li>Ajout de beaucoup d'attaques</li>
 <li>Ajout des noms de ville sur la carte de Regimys</li>
-<li>Ajout de sprites du Personnage Principal</li>
 <li>Corrections de bugs : Attaques en deux tours, initialisation des StringKeys</li>
+<li> Ajout des sprites du personnage principal coté droit gauche haut bas et du personnage en combat</li>
 </ul>
