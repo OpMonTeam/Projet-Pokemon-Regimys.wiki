@@ -5,8 +5,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>21 Octobre 2016</h3>
 <ul><li>Correction de bugs</li>
-<li>Fin des ajouts d'attaque</li>
+<li>Fin des ajouts d'attaque de la première géneration</li>
 <li>Creation du logo de Regimys</li>
+<li>Début des ajouts de Pokémons</li>
+<li>Ajout du sprite de la pokeball</li>
 </ul>
 <h3>20 Octobre 2016</h3>
 <ul><li>Ajout du journal de developpement</li>
