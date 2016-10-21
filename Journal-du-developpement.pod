@@ -4,7 +4,7 @@
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible.
 <h2>Entrées du journal</h2>
 <h3>22 Octobre 2016</h3>
-<li>Ajout du sprite du Centre Pokemon de Regimys qui fait aussi Boutique
+<li>Ajout du sprite du Centre Pokemon de Regimys qui fait aussi Boutique</li>
 <h3>21 Octobre 2016</h3>
 <ul><li>Correction de bugs</li>
 <li>Fin des ajouts d'attaque de la première géneration</li>
