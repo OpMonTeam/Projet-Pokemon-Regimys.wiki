@@ -14,6 +14,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ajout du sprite de la pokeball</li>
 <li> Ajout des sprites des pokémons en exterieur </li>
 <li> Ajout de plusieurs sprites du personnage principal </li>
+<li> Ajout du centre </li>
 </ul>
 <h3>20 Octobre 2016</h3>
 <ul><li>Ajout du journal de developpement</li>
