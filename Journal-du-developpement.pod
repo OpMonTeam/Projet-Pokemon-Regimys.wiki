@@ -5,16 +5,16 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>24 Octobre 2016</h3>
 <ul><li>Ajout de plusieurs sprites Team Mystare (Sbire Gars et Admin Scientific) </li>
-<li>Ajout de plusieurs Pokemons dans le code 49/155 </li>
+<li>Ajout de plusieurs Pokemons dans le code 52/151 </li>
 </ul>
 <h3>23 Octobre 2016</h3>
 <ul><li>Ajout de plusieurs sprites Team Mystare </li>
-<li>Ajout de plusieurs Pokemons dans le code 21/155 </li>
+<li>Ajout de plusieurs Pokemons dans le code 21/151 </li>
 </ul>
 
 <h3>22 Octobre 2016</h3>
 <ul><li>Ajout du sprite du Centre Pokemon de Regimys qui fait aussi Boutique</li>
-<li>Ajout de plusieurs Pokemons dans le code 10/155</li>
+<li>Ajout de plusieurs Pokemons dans le code 10/151</li>
 </ul>
 <h3>21 Octobre 2016</h3>
 <ul><li>Correction de bugs</li>
