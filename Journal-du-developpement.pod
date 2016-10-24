@@ -5,7 +5,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>24 Octobre 2016</h3>
 <ul><li>Ajout de plusieurs sprites Team Mystare (Sbire Gars et Admin Scientific) </li>
-<li>Ajout de plusieurs Pokemons dans le code 34/155 </li>
+<li>Ajout de plusieurs Pokemons dans le code 38/155 </li>
 </ul>
 <h3>23 Octobre 2016</h3>
 <ul><li>Ajout de plusieurs sprites Team Mystare </li>
