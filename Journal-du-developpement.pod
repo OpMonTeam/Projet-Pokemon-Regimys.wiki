@@ -14,13 +14,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h3>22 Octobre 2016</h3>
 <ul><li>Ajout du sprite du Centre Pokemon de Regimys qui fait aussi Boutique</li>
-<li>Ajout de plusieurs Pokemons dans le code 10/151</li>
+<li>Ajout de plusieurs Pokemons dans le code 12/151</li>
 </ul>
 <h3>21 Octobre 2016</h3>
 <ul><li>Correction de bugs</li>
 <li>Fin des ajouts d'attaque de la première géneration</li>
 <li>Creation du logo de Regimys</li>
-<li>Début des ajouts de Pokémons 4/155</li>
+<li>Début des ajouts de Pokémons 4/151</li>
 <li>Ajout du sprite de la pokeball</li>
 <li> Ajout des sprites des pokémons en exterieur </li>
 <li> Ajout de plusieurs sprites du personnage principal </li>
