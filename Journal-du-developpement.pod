@@ -7,6 +7,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <ul><li>Ajout des Pokémons 80/151</li>
 <li>Ajout de sprites pour le PP et l'infermière Joelle</li>
 <li>Modifications mineures</li>
+<li>Ajout des bases pour créer le systeme d'évolution</li>
 </ul>
 <h3>24 Octobre 2016</h3>
 <ul><li>Ajout de plusieurs sprites Team Mystare (Sbire Gars et Admin Scientific) </li>
