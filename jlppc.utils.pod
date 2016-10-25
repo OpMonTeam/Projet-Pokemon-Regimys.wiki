@@ -16,7 +16,7 @@ Cette methode renvoie l'heure actuelle sous le format "HH:mm:ss |"
 <h3><code>public final static String getDate()</code></h3>
 Cette methode retourne la date sous la forme "DD/MM/YYYY |"
 <h3><code>public final static String getPers(String format)</code></h3>
-Cette methode renvoie la date/l'heure actuelle selon le format indiqué en paramètre, compatible avec la classe SimpleDateFormat. La date finit par le caractère la chaine de caractère <code>" |"</code>
+Cette methode renvoie la date/l'heure actuelle selon le format indiqué en paramètre, compatible avec la classe SimpleDateFormat. La date finit par la chaine de caractère <code>" |"</code>
 
 <h2 id="log">Log</h2>
 Cet outil permet de creer un log facilement.
