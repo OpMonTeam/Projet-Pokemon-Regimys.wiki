@@ -1,8 +1,15 @@
 =begin html
 
 <h1>jlppc.utils</h1>
-Le package <code>jlppc.utils</code> est un package de ma conception, contenant quelques utilitaires pratiques que j'utilise dans mes programmes. Voici une liste de ce qu'il contient.
-<h2>Time</h2>
+Le package <code>jlppc.utils</code> est un package de ma conception, contenant quelques utilitaires pratiques que j'utilise dans mes programmes. Voici une liste de ses principaux composants.
+<ul>
+<li><a href="#time">Time</a></li>
+<li><a href="#log">Log</a></li>
+<li><a href="#hasharray">Log</a></li>
+<li><a href="#comparaisons">Comparaisons</a></li>
+<li><a href="#formattedstring">FormattedString</a></li>
+<li><a href="#fileutils">FileUtils</a></li></ul>
+<h2 id="time">Time</h2>
 La classe Time contient des utilitaires pour récuperer le temps actuel.
 <h3><code>public final static String getTime()</code></h3>
 Cette methode renvoie l'heure actuelle sous le format "HH:mm:ss |"
@@ -11,7 +18,7 @@ Cette methode retourne la date sous la forme "DD/MM/YYYY |"
 <h3><code>public final static String getPers(String format)</code></h3>
 Cette methode renvoie la date/l'heure actuelle selon le format indiqué en paramètre, compatible avec la classe SimpleDateFormat. La date finit par le caractère la chaine de caractère <code>" |"</code>
 
-<h2>Log</h2>
+<h2 id="log">Log</h2>
 Cet outil permet de creer un log facilement.
 <h3>Enumeration entry</h3>
 Cette enumeration permet de savoir le type d'entrée. Elle est affichée dans le log de la manirère suivante : "[ENTRY]". Elle permet aussi de savoir si l'entrée est une entrée d'erreur ou pas.<br/>
@@ -44,7 +51,7 @@ Il y a trois methodes writeT. La première, writeT(String text) inscrit l'heure,
 La deuxième, la methode writeT(Entry entry ,String text) permet d'inscrire, en plus de l'heure et du texte, l'entrée passée en paramètres.<br/>
 Enfin, la troisième et dernière, le methode writeT(Entry entry, FormattedString text) fait comme la deuxieme methode, mais avec un texte du type FormattedString (Voir suite).
 
-<h2>HashArray</h2>
+<h2 id="hasharray">HashArray</h2>
 La classe HashArray permet de creer des tableaux multi-types. Un tableau de HashArray permet de creer des tableaux multitypes ayant en général un rapport. Le nom des HashArray est surement mal donné, et n'a surement aucun rapport avec l'utilité (a part Array) mais je trouvais ça joli ;-)<br/>
 Les HashArray permettent aussi la creation et l'utilisation de tags au lieu des ID de cases.
 <br/>Enfin, si tous les éléments du HashArray sont "serializables", le HashArray pourra être serialisé.
@@ -91,13 +98,15 @@ Meme utilité que getObject, mais caste l'objet dans le type donné
 Retourne si l'objet est serialisable
 </h3>add(Object toAdd)</h3>
 Permet d'ajouter un objet après la dernière case du tableau (comme dans un Vector)
-<h2>Comparaisons</h2>
+
+<h2 id="comparaisons">Comparaisons</h2>
 Permet d'éviter des lignes trops longues dans les if() ou les while() (ou les for() )
 <h3>boolean multiEgal(Object source, Object...toEqual)</h3>
 Si deux objets de la liste sont identiques, retourne true, sinon, retourne false. Cette methode verifie aussi par equals. Evite de noter : <code>if(source.equals(object1) || source.equals(object2))</code> par exemple.
 <h3>boolean andEquals(Object source, Object...toEqual)</h3>
 Si tous les objets de la liste sont identiques, retourne true, sinon, retourne false. Cette methode verifie aussi par equals. Evite de noter : <code>if(source.equals(object1) && source.equals(object2))</code> par exemple.
-<h2>FormattedString</h2>
+
+<h2 id="formattedstring">FormattedString</h2>
 FormattedString est une classe permettant de creer des chaines de caractères avec des Objets.
 <h3>Constructeur</h3>
 Le constructeur est simple : <code>public FormattedString(String str,Object...objects)</code><br</>
@@ -114,7 +123,8 @@ Ces methodes remplacent System.out.println / System.err.println et System.out.pr
 Cette methode statique crée juste un nouveau FormattedString
 <h3>getOriginalValue()</h3>
 Retourne la chaine de caractère avec les %o, non transformée.
-<h2>FileUtils</h2>
+
+<h2 id="fileutils">FileUtils</h2>
 Cette classe contient des utilitaires pour la gestion de fichiers
 <h3>BufferedInputStream connectToFile(URL url)</h3>
 Retourne le BufferedInputStream du fichier accedé grace a l'URL donné.
