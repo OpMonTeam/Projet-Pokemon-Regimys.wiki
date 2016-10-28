@@ -4,7 +4,8 @@
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible.
 <h2>Entrées du journal</h2>
 <h3>28 Octobre 2016</h3>
-<ul><li>Ajout de descriptions des lieux de l'Ile Euvi, avec les Pokemons capturables</li></ul>
+<ul><li>Ajout de descriptions des lieux de l'Ile Euvi, avec les Pokemons capturables</li>
+<li>Modification mineures de la map avec les noms.</li></ul>
 <h3>25 Octobre 2016</h3>
 <ul><li>Ajout des Pokémons 80/151</li>
 <li>Ajout de sprites pour le PP et l'infermière Joelle</li>
