@@ -8,6 +8,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>1er Novembre 2016</h3>
 <ul><li> Changements par rapport au nouveau systeme d'évolution</li>
+<li>Ajout de sprites pour la mère du presonnage principal</li>
+<li>Ajout du sprite de Ornitank (provisoir, car le canon va être amélioré et les mains aussi)</li>
 <li>Ajout des Pokemon 83/151</li>
 <li>Ajout du début de la classe Player</li>
 </ul>
