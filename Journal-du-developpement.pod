@@ -8,6 +8,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ajout des Pokemon 83/151</li>
 <li>Ajout du début de la classe Player</li>
 </ul>
+<h3>-------Octobre 2016-------</h3>
 <h3>31 Octobre 2016 (Bouuuuh)</h3>
 <ul><li> Ajout du systeme d'évolution</li></ul>
 <h3>30 Octobre 2016</h3>
