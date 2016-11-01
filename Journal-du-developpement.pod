@@ -2,8 +2,8 @@
 
 <h1>Journal du developpement</h1>
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible.<br/>
-- <a href="#nov2016">Novembre 2016</a><br/>
-- <a href="#oct2016">Octobre 2016</a><br/>
+- <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
+- <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
 <h3>1er Novembre 2016</h3>
@@ -11,7 +11,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ajout des Pokemon 83/151</li>
 <li>Ajout du début de la classe Player</li>
 </ul>
-<h3 id="nov2016">-------Novembre 2016-------</h3>
+<h3>-------Novembre 2016-------</h3>
 <h3>31 Octobre 2016 (Bouuuuh)</h3>
 <ul><li> Ajout du systeme d'évolution</li></ul>
 <h3>30 Octobre 2016</h3>
