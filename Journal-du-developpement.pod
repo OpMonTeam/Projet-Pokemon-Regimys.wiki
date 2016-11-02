@@ -6,6 +6,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>2 Novembre 2016</h3>
+<ul><li> Ajout d'une animation provisoire en GIF pour le gain de niveau en combat
 <h3>1er Novembre 2016</h3>
 <ul><li> Changements par rapport au nouveau systeme d'évolution</li>
 <li>Ajout de sprites pour la mère du presonnage principal</li>
