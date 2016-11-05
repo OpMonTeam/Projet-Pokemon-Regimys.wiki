@@ -5,6 +5,7 @@ Actuellement, le jeu est en Alpha. Je vais expliquer sur cette page ma manière 
 <h2>Forme des versions</h2>
 Mes versions seront sous la forme suivante : x.xx<br/>
 Mais des fois, il arrive que je n'aie pas assez de version par rapport a mes espérances. Je crée donc des versions supplémentaires sous cette forme: x.xx pre x<br/>
+Il peut aussi arriver parfois ou je sors une version mais il y a un bug qui gène vraiment le jeu. Je crée donc une version x.x.x, les deux premiers x étant la version d'origine, et le dernier x un identifiant pour le nombre de bugs corrigés.<br/>
 Exemple : A partir de la version 0.09, il se peut que j'ai encore envie de faire des versions supplémentaires. Les versions entre la 0.09 et la 0.1 seront notées 0.1 pre 1, 0.1 pre 2 ect.<br/>
 <strong><strong>Je ne creerai pas de version avec des nombres (ex : 0.010 après la 0.9) pour des raisons de calcul et de comprehension par le programme (Même si j'oublierai souvent de changer ;-) ). C'est pour cela que je nomme mes versions avec un "pre".</strong></strong><br/>
 Enfin, les commits eux-mêmes sont chacuns des petites versions, que je n'afficherai pas dans le readme mais dans le programme. Cest "sous-versions" seront notées par des lettres. Exemple : 0.03b. Dans le cas de "pre" : 0.1 pre 3c . Ces lettres ne seront mises a jour que dans le cas de commits qui ont rapport avec le code (pas les sprites ou le ReadMe), même si je pense que j'oublierai souvent de changer.
