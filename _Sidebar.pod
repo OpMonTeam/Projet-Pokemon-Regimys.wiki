@@ -1,7 +1,7 @@
 =begin html
 
 <h1><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki">Accueil</a></h1>
-<h1>Arborescence</h1>
+<h1>Arborescence (A mettre a jour)</h1>
 <ul>
 <li>jlppc<ul>
  <li>regimys<ul>
