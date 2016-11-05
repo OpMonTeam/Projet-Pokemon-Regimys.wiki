@@ -1,7 +1,7 @@
 =begin html
 
 <h1>Bienvenue sur le Projet Regimys</h1>
-Regimys est un projet de fan-game pokémon débuté en septembre 2016 et imaginé en 2012. Ce fan-game est totalement open-source, ce qui permet aux plus grands fans de venir realiser leurs rêves les plus fous! Vous pouvez ajouter des pokémon, des attaques, des talents, et autres! Vous n'avez qu'a me proposer vos modifications et je les ajouterai peut-être au programme. Et si vous me proposez beaucoup de bonnes modifications, et qu'elles sont acceptées, vous deviendrez peut-être collaborateur! Les fichiers du projet Eclipse sont dans le depot, vous pourrez donc utiliser Eclipse très facilement. Ce wiki sert de javadoc et non d'un guide du jeu. Sur ce, bonne visite!<br/>
+Regimys est un projet de fan-game pokémon débuté en septembre 2016 et imaginé en 2012. Ce fan-game est totalement open-source, ce qui permet aux plus grands fans de venir realiser leurs rêves les plus fous! Vous pouvez ajouter des pokémon, des attaques, des talents, et autres! Vous n'avez qu'a me proposer vos modifications et je les ajouterai peut-être au programme. Et si vous me proposez beaucoup de bonnes modifications, et qu'elles sont acceptées, vous deviendrez peut-être collaborateur! Les fichiers du projet Eclipse sont dans le depot, vous pourrez donc utiliser Eclipse très facilement. Ce wiki sert de documentation et non d'un guide du jeu. Sur ce, bonne visite!<br/>
 <br/>
 Jlppc, créateur du projet Regimys. <br/>
 <br/>
@@ -9,15 +9,14 @@ Jlppc, créateur du projet Regimys. <br/>
 <strong>La suite de cette page contient des questions que vous pourriez vous poser, et leurs réponses.</strong>
 
 <h1>Le mot du programmeur : Infos sur le jeu</h1>
-<strong>Le projet n'en n'est qu'a ses débuts. Il est encore en texte. Je suis pour l'instant en train d'ajouter les attaques et les pokemons. Je suis ouvert a toute personne souhaitant m'aider en améliorant le systeme de combat et/ou d'attaque.</strong><br/>
+<strong>Le projet n'en n'est qu'a ses débuts. Il est encore en texte. Je suis pour l'instant en train d'ajouter des Pokémon. Je suis ouvert a toute personne souhaitant m'aider en améliorant le systeme de combat et/ou d'attaque.</strong><br/>
 <strong>Le wiki n'est pas encore terminé. Pour l'instant, referez-vous aux commentaires dans le programme, et n'hésitez pas a me demander des choses en cas de problème en le faisant savoir sur la page "F.A.Q" du wiki</strong><br/>
-<strong>Je ne manie pas encore Git a la perfection, donc ne vous inquetez pas si vous voyez quelques modifications, commits ou branches etranges.</strong>
 
 <h1>Le mot du graphiste</h1>
-Salut ! En ce qui me concerne, j'ai aidé Jlppc sur le projet depuis ses balbutiments, en 2012.
+Salut ! En ce qui me concerne, j'ai aidé Jlppc sur le projet depuis ses débuts, en 2012.
 Aujourd'hui, j'aide Jlppc sur le projet depuis Octobre, je m'occupe de toute la partie Graphisme, vous pouvez voir mon avancement ici : https://github.com/jlppc/Projet-Pokemon-Regimys/Graphisme
-Si vous voulez m'aider sur leprojet ou plus généralement NOUS aidez, n'héistez pas a me contacter : evandib@gmail.com
-ET SURTOUT SI VOUS VOULEZ VOUS POUVEZ CREER DE NOUVEAUX POKEMONS !
+Si vous voulez m'aider sur le projet ou plus généralement nous aider, n'héisitez pas a me contacter : evandib@gmail.com
+ET SURTOUT N'HESITEZ PAS A CREER DE NOUVEAUX POKEMONS!
 
 <h2>A quoi sert ce wiki ?</h2>
 
