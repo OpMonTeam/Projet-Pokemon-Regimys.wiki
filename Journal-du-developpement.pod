@@ -6,6 +6,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>3 - 4 - 5 Novembre 2016</h3>
+<ul><li>Passage a la version Alpha 0.05</li>
+<li>Ajout d'un systeme de combat infini avec gains d'experiences, evolutions et gains d'EV</li>
+<li>Ajout de mécaniques de jeu de base (Items, Player) pour l'instant non fonctionnels a 100%</li>
+<li>Ajout de sprites de la mère du personnage principal</li></ul>
 <h3>2 Novembre 2016</h3>
 <ul><li> Ajout d'une animation provisoire en GIF pour le gain de niveau en combat</li>
 </ul>
