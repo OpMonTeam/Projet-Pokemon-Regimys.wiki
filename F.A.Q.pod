@@ -1,6 +1,6 @@
 =begin html
 
-<h1>Besoin d'aide? La F.A.Q</h1>
+<h1>F.A.Q</h1>
 Si vous avez besoin d'aide sur le programme ou quoi que ce soit qui a un rapport, n'hésitez pas a modifier cette page avec votre question sous le format qui suit : 
 
 <h3>Question?</h3>
