@@ -6,6 +6,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>6 à 9  Novembre 2016</h3>
+<li>Ajout d'un createur de pokemon pour que tout le monde puisse en créer</li>
+<li>Ajout de quelques sprites</li>
+<li>Passage en 0.06 suite à quelques amélioration du code et de l'introduction du sac du joueur</li>
 <h3>3 - 4 - 5 Novembre 2016</h3>
 <ul><li>Passage a la version Alpha 0.05</li>
 <li>Ajout d'un systeme de combat infini avec gains d'experiences, evolutions et gains d'EV</li>
