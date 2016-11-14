@@ -7,7 +7,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3>12 - 13 Novembre 2016</h3>
-<ul><li>Ajout de plusieurs pokémons (nous sommes à 110/151 Pokemons ajoutés)</li></ul>
+<ul><li>Ajout de plusieurs pokémons (nous sommes à 110/151 Pokemons ajoutés)</li>
+<li>Correction d'un bug dans le createur de Pokémon</li></ul>
 <h3>10 - 11 Novembre 2016</h3>
 <ul><li>Ajout des POkemons 142 à 150 (nous sommes donc à 90/151 Pokemons ajoutés)</li></ul>
 <h3>6 à 9  Novembre 2016</h3>
