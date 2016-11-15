@@ -8,7 +8,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>14 - 15 Novembre</h3>
 <ul><li>Ajout de Pokemons (115/151 Pokemons ajoutés)</li>
-<li>Ajout de la fonctionnalité de sauvegarde</li></ul>
+<li>Ajout de la fonctionnalité de sauvegarde</li>
+<li>Ajout de la possibilité de capturer un Pokemon</li></ul>
 <h3>12 - 13 Novembre 2016</h3>
 <ul><li>Ajout de plusieurs pokémons (nous sommes à 110/151 Pokemons ajoutés)</li>
 <li>Correction d'un bug dans le createur de Pokémon</li>
