@@ -10,7 +10,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <ul><li>Ajout de l'objet Equipe</li>
 <li>Corrections de bugs et erreurs</li>
 <li>Modification des combats, possibilité de faire des combats Dresseur/Dresseur</li>
-<li>Ajout de 5 Pokemons (121/151)</li></ul>
+<li>Ajout de 5 Pokemons (121/151)</li>
+<li>Ajout de la musique de Fauxbourg Euvi</li></ul>
 <h3>14 - 15 Novembre 2016</h3>
 <ul><li>Ajout de Pokemons (115/151 Pokemons ajoutés)</li>
 <li>Ajout de la fonctionnalité de sauvegarde</li>
