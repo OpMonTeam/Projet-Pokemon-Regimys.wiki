@@ -1,0 +1,18 @@
+=begin html
+
+<h1>Bilans Mensuels</h1>
+Cette page regroupe les bilans de developpement mensuels
+<br/>
+<h2>15 Octobre au 17 Novembre</h2>
+Ce bilan a lieu au milleu de mois, le prochain aura lieu début decembre. Le jeu a enormement avancé.
+<h3>Resumé des nouveautées</h3><ul>
+<li>Ajout du "jeu" en lui même : on peut combattre avec une equipe de jusqu'a 6 pokemons</li>
+<li>Ajout des items</li>
+<li>Ajout de la sauvegarde</li>
+<li>Ajout presque complet des elements de la 1ere generation</li>
+<li>Ajout de graphismes, et de la première musique du jeu</li>
+<li>Support des evolutions et de la capture de Pokémon</li></ul>
+<h3>Bugs connus</h3><ul>
+<li>Peut-être des problèmes au niveau des affinitées de type</li>
+<li>Peut-être des problèmes d'accents</li>
+<li>Peut-être des problèmes au niveau du createur de Pokémon</li></ul>
