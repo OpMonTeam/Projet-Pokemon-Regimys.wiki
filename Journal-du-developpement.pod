@@ -6,6 +6,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>21 - 23 Novembre 2016</h3>
+<ul><li>Ajout de plusieurs pokemons notamment Evoli et ses evolutions (143/151)</li>
+<li>Corrections de fautes d'othographes</li>
+<li>Ajout de musiques (erreur, ville random,)</li></ul>
 <h3>20 Novembre 2016</h3>
 <ul><li>Ajout de 3 pokémons (135/151)</li></ul>
 <h3>19 Novembre 2016</h3>
