@@ -20,14 +20,15 @@ ET SURTOUT N'HESITEZ PAS A CREER DE NOUVEAUX POKEMONS!
 
 <h2>A quoi sert ce wiki ?</h2>
 
-Comme dit plus haut, ce wiki sert surtout de Javadoc. Il y aura une page par classe (sauf classes répetitives et inutiles a documenter comme les attaques) et autres choses que je n'ai pas encore prévues.
+Comme dit plus haut, ce wiki sert surtout de Javadoc. Il y aura une page par classe (sauf classes répetitives et inutiles a documenter comme les attaques) et autres choses que je n'ai pas encore prévues. Le wiki sert aussi a expliquer quelques petites choses, comme ma manière de gerer les versions, ou de donner des actualités sur le développement du jeu.
 
 <h2>Vous êtes combien?</h2>
 
-Sur ce projet, nous ne sommes que 2:<br/><ul>
+Sur ce projet, nous sommes 2:<br/><ul>
 <li>Moi, Jlppc, je m'occupe de la musique, de l'histoire et de la programmation.</li>
 <li>Mon coequipier, navet56, s'occupe de tous les graphismes hors nintendo.</li></ul>
-Nous nous occupons tous les deux de remplir le Journal de Developpement.
+Nous nous occupons tous les deux de remplir le Journal de Developpement.<br/>
+Il y a quelques personnes parmi nos connaîssances qui peuvent venir nous aider aussi de temps en temps, et même VOUS, qui lisez ce message, pouvez nous aidez.
 
 <h2>Ma façon de programmer</h2>
 
@@ -37,10 +38,10 @@ Je ne vous oblige pas à la suivre, mais c'est surtout pour que vous compreniez 
 <li>Je n'utilise pas de setteurs de booleens. Si j'ai besoin de modifier un booleen, je le met public, car les booleens n'ont que très peu besoin d'être verifiés (Je ne met des setteurs uniquement si c'est vraiment necessaire dans le cas des booleens UNIQUEMENT, les autres types ont bien des setteurs tout le temps (sauf flemme temporaire))</li>
 <li>Pour être en accord avec les deux règles précédentes, les boolean n'ont de getteurs que si ils ne doivent pas être modifiés.</li>
 <li>Je trie rarement mes methodes (Je devrais)</li>
-<li>J'utilise la convention camelCase (Je ne mets pas d'underscore, je crois savoir que ça se fait beaucoup en C++, pour ceux qui programment dans ce langage)</li>
-<li>Je déclare le plus souvent possible mes classes final</li>
+<li>J'utilise la convention camelCase (Je ne mets pas d'underscore, excepté dans les variables déclarées final, je crois savoir que ça se fait beaucoup en C++, pour ceux qui programment dans ce langage)</li>
+<li>Je déclare le plus souvent possible mes classes final (Bien que j'oublie parfois)</li>
 <li>J'ajoute l'annotation @Static du package jlppc.utils pour les classes ne contenant que des methodes ou variables statiques (Quoique je l'oublie parfois, n'hésitez pas a me dire de le mettre dans ce cas!)</li>
 <li>Je n'utilise que très rarement l'annotation SupressWarnings</li>
 <li>Toutes mes variables dans des enumerations sont public, mais sont final. (Donc pas de getteurs)</ul>
 <li>J'utilise a la place de beaucoup d'objets String un utilitaire de jlppc.utils nommé FormattedString. Plus d'infos sur la page de jlppc.utils</li>
-
+<li>Il m'arrive de faire des "scéances de nettoyage", ou je documente et ou je verifie mon code. Donc ne vous habituez pas a la forme du code, il peut arriver que je le trie.</li>
