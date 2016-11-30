@@ -3,6 +3,16 @@
 <h1>Bilans Mensuels</h1>
 Cette page regroupe les bilans de developpement mensuels
 <br/>
+<h2>17 Novembre au 30 Novembre</h2>
+Ce bilan permet de regler les bilans au début ou fin des mois, et de faire le point, car le jeu a bien avancé.
+<h3>Résumé des nouveautées</h3><ul>
+<li>Ajout de tous les pokémons de la 1ère génération</li>
+<li>Passage en 0.07</li>
+<li>Début de l'ajout des CT</li>
+<li>Ajout de l'évolution des évolis (probablement bugée)</li>
+<li>Support des combats entre equipes de pokémon</li></ul>
+<h3>Avertissements</h3>
+<ul><li><strong>Le créateur de pokémon n'est plus valide. Il n'est pas à jour.</strong></li></ul>
 <h2>15 Octobre au 17 Novembre</h2>
 Ce bilan a lieu au milleu de mois, le prochain aura lieu début decembre. Le jeu a enormement avancé.
 <h3>Resumé des nouveautées</h3><ul>
@@ -10,7 +20,7 @@ Ce bilan a lieu au milleu de mois, le prochain aura lieu début decembre. Le jeu
 <li>Ajout des items</li>
 <li>Ajout de la sauvegarde</li>
 <li>Ajout presque complet des elements de la 1ere generation</li>
-<li>Ajout de graphismes, et de la première musique du jeu</li>
+<li>Ajout de graphismes (Dans le fichier Ressources), et de la première musique du jeu</li>
 <li>Support des evolutions et de la capture de Pokémon</li></ul>
 <h3>Bugs connus</h3><ul>
 <li>Peut-être des problèmes au niveau des affinitées de type</li>
