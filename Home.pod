@@ -14,7 +14,7 @@ Jlppc, créateur du projet Regimys. <br/>
 
 <h1>Le mot du graphiste</h1>
 Salut ! En ce qui me concerne, j'ai aidé Jlppc sur le projet depuis ses débuts, en 2012.
-Aujourd'hui, j'aide Jlppc sur le projet depuis Octobre, je m'occupe de toute la partie Graphisme, vous pouvez voir mon avancement ici : https://github.com/jlppc/Projet-Pokemon-Regimys/Graphisme
+Aujourd'hui, j'aide Jlppc sur le projet depuis Octobre, je m'occupe de toute la partie Graphisme, vous pouvez voir mon avancement <a href="https://github.com/jlppc/Projet-Pokemon-Regimys/Ressources">ici</a>.
 Si vous voulez m'aider sur le projet ou plus généralement nous aider, n'héisitez pas a me contacter : evandib@gmail.com
 ET SURTOUT N'HESITEZ PAS A CREER DE NOUVEAUX POKEMONS!
 
