@@ -43,5 +43,5 @@ Je ne vous oblige pas à la suivre, mais c'est surtout pour que vous compreniez 
 <li>J'ajoute l'annotation @Static du package jlppc.utils pour les classes ne contenant que des methodes ou variables statiques (Quoique je l'oublie parfois, n'hésitez pas a me dire de le mettre dans ce cas!)</li>
 <li>Je n'utilise que très rarement l'annotation SupressWarnings</li>
 <li>Toutes mes variables dans des enumerations sont public, mais sont final. (Donc pas de getteurs)</ul>
-<li>J'utilise a la place de beaucoup d'objets String un utilitaire de jlppc.utils nommé FormattedString. Plus d'infos sur la page de jlppc.utils</li>
+<li>J'utilise a la place de beaucoup d'objets String a afficher un utilitaire de jlppc.utils nommé FormattedString. Plus d'infos sur la page de jlppc.utils</li>
 <li>Il m'arrive de faire des "scéances de nettoyage", ou je documente et ou je verifie mon code. Donc ne vous habituez pas a la forme du code, il peut arriver que je le trie.</li>
