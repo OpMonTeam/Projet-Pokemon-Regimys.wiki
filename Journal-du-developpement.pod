@@ -6,6 +6,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>24 - 30 Novembre 2016</h3>
+<ul><li>Fin des ajouts de Pokempons de la 1G</li>
+<li>Passage en 0.07</li>
+<li>Debut des ajout des Pkms de la 2G (154/252)<li>
+<li>Nouveau contributeur majeur viens de rejoindre l'aventure : Dogmotion </li></ul>
 <h3>21 - 23 Novembre 2016</h3>
 <ul><li>Ajout de plusieurs pokemons notamment Evoli et ses evolutions (143/151)</li>
 <li>Corrections de fautes d'othographes</li>
