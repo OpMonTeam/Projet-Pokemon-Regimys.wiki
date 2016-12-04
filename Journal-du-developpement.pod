@@ -7,6 +7,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>4 Decembre 2016</h3>
+<ul><li>Modifications des musiques</li>
+<li>Ajout de la branche GUI et premiers commits pour cette branche</li></ul>
 <h3>1 - 3 Decembre 2016</h3>
 <ul><li>Debut des ajout des Pkms de la 2G (154/252)</li>
 <li>Debut des ajouts de CTs</li>
