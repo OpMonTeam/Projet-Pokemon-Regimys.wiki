@@ -2,6 +2,6 @@
 
 <h1><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki">Accueil</a></h1>
 <h1><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/Versions">Gestion des versions</a></h1>
-<h1><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/Bilans-Bi-Mensuels">Bilans bimensuels</a></h1>
+<h1><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/Bilans-Mensuels">Bilans bimensuels</a></h1>
 <h1><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/Journal-du-developpement">Journal du développement</a></h1>
 <h1><a href="https://github.com/jlppc/Projet-Pokemon-Regimys/wiki/F.A.Q">F.A.Q</a></h1>
