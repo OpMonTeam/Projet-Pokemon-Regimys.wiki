@@ -3,6 +3,25 @@
 <h1>Bilans Mensuels</h1>
 Cette page regroupe les bilans de developpement mensuels
 <br/>
+<h2>1er au 25 décembre</h2>
+Pendant ce mois, beaucoup de choses ont été faites, même si cela ne se voit pas au niveau des versions.
+<h3>Résumé du travail accompli</h3><ul>
+<li>Début du travail sur l'interface graphique : <ul>
+ <li>Ajout des éléments</li>
+ <li>Ajout des Threads differents</li>
+ <li>Ajout de log</li>
+ <li>Gestion des dialogues</li>
+<li>Ajout de logs et d'une gestion d'exceptions basique</li></ul>Le tout dans la branche "gui"</li>
+<li>Début d'ajout de pokémon de 2de génération</li>
+<li>Ajout d'attaques par niveau (juste chez bulbizarre</li>
+<li>Ajout d'une intelligence artificielle pour les combats</li>
+<li>Création d'un launcher non disponible pour l'instant, prévu pour la a0.1</li>
+<li>Ajout d'un site a l'addresse <a href="http://regimys.jlppc.tk">regimys.jlppc.tk</a><ul>
+ <li>Ajout d'une documentation de quelques classes (a améliorer)</li>
+ <li>Ajout d'une page de téléchargement propre</li></ul></li>
+</ul><h3>Avertissements</h3><ul>
+<li>Le createur de pokémon n'est toujours pas a jour. Je prévois de le mettre a jour une fois la a0.1 sortie</li>
+<li>Il y a toujours des bugs d'accents. Nous sommes ouverts a toute personne voulant les corriger, n'étant pas notre priorité actuelle</li></ul>
 <h2>17 Novembre au 30 Novembre</h2>
 Ce bilan permet de regler les bilans au début ou fin des mois, et de faire le point, car le jeu a bien avancé.
 <h3>Résumé des nouveautées</h3><ul>
@@ -14,7 +33,7 @@ Ce bilan permet de regler les bilans au début ou fin des mois, et de faire le p
 <h3>Avertissements</h3>
 <ul><li><strong>Le créateur de pokémon n'est plus valide. Il n'est pas à jour.</strong></li></ul>
 <h2>15 Octobre au 17 Novembre</h2>
-Ce bilan a lieu au milleu de mois, le prochain aura lieu début decembre. Le jeu a enormement avancé.
+Ce bilan a lieu au millieu de mois, le prochain aura lieu fin decembre. Le jeu a enormement avancé.
 <h3>Resumé des nouveautées</h3><ul>
 <li>Ajout du "jeu" en lui même : on peut combattre avec une equipe de jusqu'a 6 pokemons</li>
 <li>Ajout des items</li>
