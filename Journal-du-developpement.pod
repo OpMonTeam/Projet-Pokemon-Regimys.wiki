@@ -7,6 +7,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>24 - 27 Decembre 2016</h3>
+<ul><li>AJout de 5 Pokemons (184/251)</li>
+<li>Amelioration de l'intelligence artificielle en combat</li>
+<li>Amelioration de la documentation</li></ul>
 <h3>15 - 23 Decembre 2016</h3>
 <ul><li>Creation de la première version du jeu en GUI (avec des graphismes et non du texte)</li>
 <li>Ajout du sprite de Jlppc</li></ul>
