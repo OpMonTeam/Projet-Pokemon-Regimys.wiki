@@ -7,6 +7,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>28 - 2 Decembre 2016 (Joyeuses fêtes)</h3>
+<ul><li>Petite pause de fin d'année :)</li></ul>
 <h3>24 - 27 Decembre 2016</h3>
 <ul><li>AJout de 5 Pokemons (184/251)</li>
 <li>Amelioration de l'intelligence artificielle en combat</li>
