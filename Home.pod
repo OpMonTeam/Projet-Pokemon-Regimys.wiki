@@ -10,7 +10,7 @@ Jlppc, créateur du projet Regimys. <br/>
 
 <h1>Le mot du programmeur : Infos sur le jeu</h1>
 <strong>Le projet n'en n'est qu'a ses débuts. Le jeu n'est encore qu'en console, mais il passera bientôt en version graphique. Le début de la version graphique se trouve dans la branche gui.</strong><br/>
-<strong>Le wiki n'est pas encore terminé. Pour l'instant, referez-vous aux commentaires dans le programme, et n'hésitez pas a me demander des choses en cas de problème en le faisant savoir sur la page "F.A.Q" du wiki</strong><br/>
+<strong>La prévision des versions a été modifiée : La version graphique arrivera plus tôt que prévu!</strong></br>
 
 <h1>Le mot du graphiste</h1>
 Salut ! En ce qui me concerne, j'ai aidé Jlppc sur le projet depuis ses débuts, en 2012.
