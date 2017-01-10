@@ -2,15 +2,20 @@
 
 <h1>Journal du developpement</h1>
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------janvier-2017-------">Janvier 2017</a><br/>
 - <a href="#-------decembre-2016-------">Decembre 2016</a><br/>
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
-<h3>1 - 4 Decembre 2016</h3>
+<h3>5 - 11 Janvier 2017</h3>
+<ul><li>Changement du site de dépot, il a maintenant un dépot pour le site uniquement</li>
+<li>Ajout de 2 Pokemons</li></ul>
+<h3>1 - 4 Janvier 2017</h3>
 <ul><li>Ajout de la possibilité de choix d'un surnom en GUI (Graphique)</li>
 <li>Ajout de la possibilité d'apprendre des attaques par niveau (pour les Pokemons)</li>
 <li>Ajout des 5 premières attaques par niveau pour les 4 premiers pokemons</li></ul>
+<h3>-------Janvier 2017-------</h3>
 <h3>28 - 31 Decembre 2016 (Joyeuses fêtes)</h3>
 <ul><li>Petite pause de fin d'année :)</li></ul>
 <h3>24 - 27 Decembre 2016</h3>
