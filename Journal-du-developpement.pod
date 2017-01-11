@@ -8,6 +8,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>11 Janvier 2017</h3>
+<ul><li>Ajout de 5 Pokemons</li>
+<li>Correction de bugs</li></ul>
 <h3>5 - 10 Janvier 2017</h3>
 <ul><li>Changement du site de dépot, il a maintenant un dépot pour le site uniquement</li>
 <li>Ajout de 8 Pokemons (192/251)</li></ul>
