@@ -15,7 +15,12 @@ JOYEUSE ANNEE 2017!
 <li>Correction du bug d'accents et de sa cause</li>
 <li>Début des ajouts d'attaque par niveau, la fonctionnalité n'est pas encore présente</li>
 </ul>
-
+<h3>Le mot du dev</h3>
+Merci de suivre le projet pokémon Regimys. Le nombre de personnes nous aidant sur le projet grandit petit a petit, et je vous en remercie. Le format de ces bilans mensuel change un peu : Les bilans pourront être Bi-mensuels quand je le désire. Encore merci, et bonne année.
+<h3>Avertissements</h3><ul>
+<li>Le createur de Pokémon sera mis à jour... un jour. Pour l'instant, il manque l'xp de base.</li>
+<li>Il faut verifier si les tables de type sont bien faites, j'ai des doutes...</li>
+</ul>
 <h2>[BILAN DE FIN DE MOIS] 1er au 25 décembre</h2>
 Pendant ce mois, beaucoup de choses ont été faites, même si cela ne se voit pas au niveau des versions.
 <h3>Résumé du travail accompli</h3><ul>
