@@ -3,7 +3,20 @@
 <h1>Bilans Mensuels</h1>
 Cette page regroupe les bilans de developpement mensuels
 <br/>
-<h2>1er au 25 décembre</h2>
+<h2>[BILAN DE MI-MOIS] 26 décembre au 13 janvier</h2>
+JOYEUSE ANNEE 2017!
+<h3>Résumé du travail accompli</h3><ul>
+<li>Ajout de plusieurs Pokémon</li>
+<li>La scène d'intro de l'interface graphique est terminé : Début du travail sur l'interface de combat</li>
+<li>Début du travail avec les "Projets" et "Issues" sur Github, cela permet une meilleure organisation</li>
+<li>Déplacement du site vers un autre dépot</li>
+<li>Changement de l'URL du site (regimys.tk)</li>
+<li>Ajout de documentation</li>
+<li>Correction du bug d'accents et de sa cause</li>
+<li>Début des ajouts d'attaque par niveau, la fonctionnalité n'est pas encore présente</li>
+</ul>
+
+<h2>[BILAN DE FIN DE MOIS] 1er au 25 décembre</h2>
 Pendant ce mois, beaucoup de choses ont été faites, même si cela ne se voit pas au niveau des versions.
 <h3>Résumé du travail accompli</h3><ul>
 <li>Début du travail sur l'interface graphique : <ul>
@@ -22,7 +35,7 @@ Pendant ce mois, beaucoup de choses ont été faites, même si cela ne se voit p
 </ul><h3>Avertissements</h3><ul>
 <li>Le createur de pokémon n'est toujours pas a jour. Je prévois de le mettre a jour une fois la a0.1 sortie</li>
 <li>Il y a toujours des bugs d'accents. Nous sommes ouverts a toute personne voulant les corriger, n'étant pas notre priorité actuelle</li></ul>
-<h2>17 Novembre au 30 Novembre</h2>
+<h2>[BILAN DE FIN DE MOIS] 17 Novembre au 30 Novembre</h2>
 Ce bilan permet de regler les bilans au début ou fin des mois, et de faire le point, car le jeu a bien avancé.
 <h3>Résumé des nouveautées</h3><ul>
 <li>Ajout de tous les pokémons de la 1ère génération</li>
@@ -32,8 +45,8 @@ Ce bilan permet de regler les bilans au début ou fin des mois, et de faire le p
 <li>Support des combats entre equipes de pokémon</li></ul>
 <h3>Avertissements</h3>
 <ul><li><strong>Le créateur de pokémon n'est plus valide. Il n'est pas à jour.</strong></li></ul>
-<h2>15 Octobre au 17 Novembre</h2>
-Ce bilan a lieu au millieu de mois, le prochain aura lieu fin decembre. Le jeu a enormement avancé.
+<h2>[PREMIER BILAN] 15 Octobre au 17 Novembre</h2>
+Ce bilan a lieu au milieu de mois, le prochain aura lieu fin decembre. Le jeu a enormement avancé.
 <h3>Resumé des nouveautées</h3><ul>
 <li>Ajout du "jeu" en lui même : on peut combattre avec une equipe de jusqu'a 6 pokemons</li>
 <li>Ajout des items</li>
