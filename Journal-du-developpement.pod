@@ -8,6 +8,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>17 - 20 Janvier 2017</h3>
+<ul><li>Ajout de 6 Pokemons (222/251)</li></ul>
 <h3>14 - 16 Janvier 2017</h3>
 <ul><li>Nouveau contributeur : Ricardo (linkyFR)</li>
 <li>Ajout de 8 Pokemons (216/251)</li></ul>
