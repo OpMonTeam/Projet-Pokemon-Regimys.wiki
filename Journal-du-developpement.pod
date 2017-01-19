@@ -11,7 +11,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h3>17 - 20 Janvier 2017</h3>
 <ul><li>Deplacement des fichiers de ressources vers les fichiers GUI d'execution pour pouvoir les utiliser</li>
 <li>Grosse amélioration de la sauvegarde dans le jeu, possibilité de sauvegarde du joueur, des pokemons etc...</li>
-<li>Ajout de 6 Pokemons (222/251)</li>
+<li>Ajout de 11 Pokémons (227/251)</li>
 <li>GUI : Amelioration de l'intro + debut du travail sur l'interface en combat</li></ul>
 <h3>14 - 16 Janvier 2017</h3>
 <ul><li>Nouveau contributeur : Ricardo (linkyFR)</li>
