@@ -1,4 +1,0 @@
-=begin html
-
-<h1>Erreur 404</h1>
-Cette page du wiki est une page qui est accessible soit depuis le menu (donc vous n'avez rien a faire ici), soit depuis un lien qui n'est pas encore disponible (documentation non achevée). Revenez donc a la page précedente!
