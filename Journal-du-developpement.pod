@@ -10,7 +10,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>21 Janvier 2017</h3>
 <ul><li>Nouveau contributeur : Aerzia</li>
-<li>Ajout de 20 Pokemons (252/252)</li>
+<li>Ajout de 19 Pokemons (251/251)</li>
 <li>Fin des ajouts de Pokemons de la 2eme Generation</li>
 <li>Création de la branche API</li></ul>
 <h3>17 - 20 Janvier 2017</h3>
