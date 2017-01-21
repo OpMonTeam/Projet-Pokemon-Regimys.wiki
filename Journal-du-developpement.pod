@@ -8,8 +8,14 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>21 Janvier 2017</h3>
+<ul><li>Nouveau contributeur : Aerzia</li>
+<li>Ajout de 20 Pokemons (252/252)</li>
+<li>Fin des ajouts de Pokemons de la 2eme Generation</li>
+<li>Création de la branche API</li>
 <h3>17 - 20 Janvier 2017</h3>
 <ul><li>Deplacement des fichiers de ressources vers les fichiers GUI d'execution pour pouvoir les utiliser</li>
+<li>Création de la branche Save</li>
 <li>Début de l'amélioration de la sauvegarde dans le jeu</li>
 <li>Ajout de 16 Pokémons (232/251)</li>
 <li>Ajout des sprites du rival</li>
