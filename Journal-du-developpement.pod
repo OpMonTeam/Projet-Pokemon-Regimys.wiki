@@ -11,8 +11,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h3>21 Janvier 2017</h3>
 <ul><li>Debut du travail sur le chargement du jeu, avec le chargement des pokemons et des attaques</li>
 <li>Ajout de 13 attaques par niv (20/251)</li>
-</li>Amelioration de l'API Rubi, avec notamment les Pokemons</li>
-</li>Corrections des bugs de syntaxes pour les Pokemons de la 2G</li></ul>
+<li>Amelioration de l'API Rubi, avec notamment les Pokemons</li>
+<li>Corrections des bugs de syntaxes pour les Pokemons de la 2G</li></ul>
 <h3>21 Janvier 2017</h3>
 <ul><li>Nouveau contributeur : Aerzia</li>
 <li>Ajout de 19 Pokemons (251/251)</li>
