@@ -8,6 +8,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>25 - 27 Janvier 2017</h3>
+<ul><li>Ajout des attaques de 2 Pokemons (22/251)</li></ul>
 <h3>22 - 24 Janvier 2017</h3>
 <ul><li>Debut du travail sur le chargement du jeu, avec le chargement des pokemons et des attaques</li>
 <li>Ajout de 13 attaques par niv (20/251)</li>
