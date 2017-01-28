@@ -8,6 +8,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>28 Janvier 2017</h3>
+<ul><li>Ajout du fond pour le combat en hautes herbes et du fond pour l'introduction du jeu</li>
+<li>TRansposition en C++ de plusieurs fichiers du jeu</li>
+</ul>
 <h3>25 - 27 Janvier 2017</h3>
 <ul><li>Passage en version Alpha 0.07.1 avec comme principale nouveauté des corrections de bugs et ajouts de Pokemons</li>
 <li>Création de la branche C++ et début de la transposition dans ce langage</li>
