@@ -22,14 +22,6 @@ ET SURTOUT N'HESITEZ PAS A CREER DE NOUVEAUX POKEMONS!
 
 Le wiki sert a expliquer quelques petites choses, comme ma manière de gerer les versions, de programmer ou autre, ou de donner des actualités sur le développement du jeu.
 
-<h2>Vous êtes combien?</h2>
-
-Sur ce projet, nous sommes 2:<br/><ul>
-<li>Moi, Jlppc, je m'occupe de la musique, de l'histoire et de la programmation.</li>
-<li>Mon coequipier, navet56, s'occupe de tous les graphismes hors nintendo et m'aide dans la musique, améliore mes idées de scenario et ajout des pokémon avec d'autres personnes dans le code.</li></ul>
-Nous nous occupons tous les deux de remplir le Journal de Developpement.<br/>
-Il y a quelques personnes parmi nos connaîssances qui peuvent venir nous aider aussi de temps en temps, et même VOUS, qui lisez ce message, pouvez nous aidez.
-
 <h2>Ma façon de programmer</h2>
 
 Je ne vous oblige pas à la suivre, mais c'est surtout pour que vous compreniez ma manière de programmer et vous permettre de lire mon code plus facilement:<br/><ul>
