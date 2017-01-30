@@ -10,7 +10,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>30 Janvier 2017</h3>
 <ul><li>Transposition de Espece et Caractère en C++</li>
-<li>Ajout de 6 attaques par niveau (38/251)</li></ul>
+<li>Ajout de 6 attaques par niveau (38/251)</li>
+<li>Ajout d'un aperçu de ce que sera l'interface graphique en combat</li></ul>
 <h3>28 -29 Janvier 2017</h3>
 <ul><li>Ajout du fond pour le combat en hautes herbes, pour les grottes et pour l'introduction du jeu</li>
 <li>Transposition en C++ de plusieurs fichiers du jeu</li>
