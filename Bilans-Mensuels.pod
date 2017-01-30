@@ -14,7 +14,7 @@ En effet, il est très difficile de récapituler le travail accompli pendant cet
 Ces changements vont apporter BEAUCOUP de differences au niveau du jeu, et quelques abandons d'anciennes idées. Par exemple, le systeme de fenetres internes est annulé pour plus de stabilité avec SDL : Fenetre simple, possibilité de plein écran. Le launcher reste en Java, et quelques sous-programmes en Java seront developpés, du fait qu'il y a quelques fonctionalitées que je sais faire en Java mais pas en C++ (online par exemple, mais j'essayerai de trouver comment en C++). Comme d'habitude, la liste des pokémon augmente, et les collaborateurs ont commencé les attaques. L'ajout des pokémon et attaques reste en Java, je m'en chargerai de les convertir en C++
 <h3>Consequences</h3>
 La première consequence de tous ces changements va d'abord être négative : En effet, cela va prendre du TEMPS. BEAUCOUP de temps. Mais cela va permettre aussi de joyeuses consequences :<ul>
-<li>Une rapiditée de jeu accrue (Bon c'est en jeu en 2D mais quand même)</li>
+<li>Une rapiditée de jeu accrue (Bon c'est un jeu en 2D mais quand même)</li>
 <li>Une facilité de programmation des evenements avec SDL</li>
 <li>Un systeme de mods revu, avec plein de choses possibles (Même des mods en DLL!!!)</li>
 <li>Un systeme de sauvegarde efficace</li>
