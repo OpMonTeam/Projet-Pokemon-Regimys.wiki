@@ -3,6 +3,22 @@
 <h1>Bilans Mensuels</h1>
 Cette page regroupe les bilans de developpement mensuels
 <br/>
+<h2>[BILAN DE FIN DE MOIS] du 13 au 30 janvier</h2>
+<h3>Résumé du travail accompli... OU PAS.</h3>
+En effet, il est très difficile de récapituler le travail accompli pendant cette periode, cause aux changements de grande envergure dans le code du jeu. Alors...
+<h3>Récapitulatif des changements</h3>
+<ul><li>Changement du langage en C++!!! Je suis en train actuellement de tout reprogrammer le jeu en C++. Parce que...</li>
+<li>Changement du modèle de l'interface graphique : Je préfère utiliser SDL! C'est la raison pourquoi je passe en C++!</li>
+<li>Changement intégral du systeme de sauvegarde : J'ai totalement changé le systeme de sauvegarde avec un codage d'abord en Java pour voir, puis je le metterai en C++</li></ul>
+<h3>Mot du dev</h3>
+Ces changements vont apporter BEAUCOUP de differences au niveau du jeu, et quelques abandons d'anciennes idées. Par exemple, le systeme de fenetres internes est annulé pour plus de stabilité avec SDL : Fenetre simple, possibilité de plein écran. Le launcher reste en Java, et quelques sous-programmes en Java seront developpés, du fait qu'il y a quelques fonctionalitées que je sais faire en Java mais pas en C++ (online par exemple, mais j'essayerai de trouver comment en C++). Comme d'habitude, la liste des pokémon augmente, et les collaborateurs ont commencé les attaques. L'ajout des pokémon et attaques reste en Java, je m'en chargerai de les convertir en C++
+<h3>Consequences</h3>
+La première consequence de tous ces changements va d'abord être négative : En effet, cela va prendre du TEMPS. BEAUCOUP de temps. Mais cela va permettre aussi de joyeuses consequences :<ul>
+<li>Une rapiditée de jeu accrue (Bon c'est en jeu en 2D mais quand même)</li>
+<li>Une facilité de programmation des evenements avec SDL</li>
+<li>Un systeme de mods revu, avec plein de choses possibles (Même des mods en DLL!!!)</li>
+<li>Un systeme de sauvegarde efficace</li>
+</ul>En echange de temps, il sera possible de creer beaucoup plus de choses. Actuellement, au temps de ce bilan, le jeu est presque a la moitié de sa "conversion". Ensuite, il faudra le tester et le debbuger. En attendant, merci de suivre le projet, et merci de votre patience!
 <h2>[BILAN DE MI-MOIS] 26 décembre au 13 janvier</h2>
 JOYEUSE ANNEE 2017!
 <h3>Résumé du travail accompli</h3><ul>
