@@ -11,7 +11,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>1 Fevrier 2017</h3>
 <ul><li>Transposition de plusieurs fichiers vers le langage C++</li>
-<li>Amelioration de l'aperçu</li></ul>
+<li>Amelioration de l'aperçu</li>
+<li>Ajout de la traduction anglaise du README</li>
+</ul>
 <h3>-------Fevrier 2017-------</h3>
 <h3>30 - 31 Janvier 2017</h3>
 <ul><li>Transposition de Espece et Caractère en C++</li>
