@@ -2,13 +2,18 @@
 
 <h1>Journal du developpement</h1>
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------fevrier-2017-------">Fevrier 2017</a><br/>
 - <a href="#-------janvier-2017-------">Janvier 2017</a><br/>
 - <a href="#-------decembre-2016-------">Decembre 2016</a><br/>
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
-<h3>30 Janvier 2017</h3>
+<h3>1 Fevrier 2017</h3>
+<ul><li>Transposition de plusieurs fichiers vers le langage C++</li>
+<li>Amelioration de l'aperçu</li></ul>
+<h3>-------Fevrier 2017-------</h3>
+<h3>30 - 31 Janvier 2017</h3>
 <ul><li>Transposition de Espece et Caractère en C++</li>
 <li>Ajout de 6 attaques par niveau (38/251)</li>
 <li>Ajout d'un aperçu de ce que sera l'interface graphique en combat</li></ul>
