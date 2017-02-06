@@ -9,6 +9,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>6 - 10 Fevrier 2017</h3>
+<ul><li>Fin de la transposition basique en C++, il manque les attaques, pokemons et items</li>
+<li>Ajout de la version compilé du Regimys.jar alpha z0.07.1</li></ul>
 <h3>2 - 5 Fevrier 2017</h3>
 <ul><li>Ajout de 16 attaques par niveau (54/251)</li>
 <li>Transposition de plusieurs attaques en C++</li></ul>
