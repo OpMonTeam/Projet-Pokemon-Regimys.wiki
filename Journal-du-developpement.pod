@@ -10,7 +10,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3>6 - 10 Fevrier 2017</h3>
-<ul><li>Fin de la traduction des composants en C++. Il ne manque plus qu'a ajouter des elements (items, attaques, pokémon) et a compiler (en cours de correction d'erreurs)</li>
+<ul><li>Fin de la traduction des composants en C++. Il ne manque plus qu'a ajouter des elements (items, attaques, pokémon) et a compiler</li>
 <li>Ajout de la version compilé du Regimys.jar alpha 0.07.1</li></ul>
 <h3>2 - 5 Fevrier 2017</h3>
 <ul><li>Ajout de 16 attaques par niveau (54/251)</li>
