@@ -10,11 +10,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3>6 - 10 Fevrier 2017</h3>
-<ul><li>Fin de la transposition basique en C++, il manque les attaques, pokemons et items</li>
-<li>Ajout de la version compilé du Regimys.jar alpha z0.07.1</li></ul>
+<ul><li>Fin de la traduction des composants en C++. Il ne manque plus qu'a ajouter des elements (items, attaques, pokémon) et a compiler (en cours de correction d'erreurs)</li>
+<li>Ajout de la version compilé du Regimys.jar alpha 0.07.1</li></ul>
 <h3>2 - 5 Fevrier 2017</h3>
 <ul><li>Ajout de 16 attaques par niveau (54/251)</li>
-<li>Transposition de plusieurs attaques en C++</li></ul>
+<li>Traduction de plusieurs attaques en C++</li></ul>
 <h3>1 Fevrier 2017</h3>
 <ul><li>Transposition de plusieurs fichiers vers le langage C++</li>
 <li>Amelioration de l'aperçu</li>
@@ -22,16 +22,16 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 </ul>
 <h3>-------Fevrier 2017-------</h3>
 <h3>30 - 31 Janvier 2017</h3>
-<ul><li>Transposition de Espece et Caractère en C++</li>
+<ul><li>Traduction de Espece et Caractère en C++</li>
 <li>Ajout de 6 attaques par niveau (38/251)</li>
 <li>Ajout d'un aperçu de ce que sera l'interface graphique en combat</li></ul>
 <h3>28 -29 Janvier 2017</h3>
 <ul><li>Ajout du fond pour le combat en hautes herbes, pour les grottes et pour l'introduction du jeu</li>
-<li>Transposition en C++ de plusieurs fichiers du jeu</li>
+<li>Traduction en C++ de plusieurs fichiers du jeu</li>
 </ul>
 <h3>25 - 27 Janvier 2017</h3>
 <ul><li>Passage en version Alpha 0.07.1 avec comme principale nouveauté des corrections de bugs et ajouts de Pokemons</li>
-<li>Création de la branche C++ et début de la transposition dans ce langage</li>
+<li>Création de la branche C++ (cpp) et début de la traduction dans ce langage</li>
 <li>Ajout des attaques de 12 Pokemons (32/251)</li></ul>
 <h3>22 - 24 Janvier 2017</h3>
 <ul><li>Debut du travail sur le chargement du jeu, avec le chargement des pokemons et des attaques</li>
