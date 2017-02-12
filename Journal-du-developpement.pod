@@ -11,7 +11,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>11 - 12 Fevrier 2017</h3>
 <ul><li>Compilation en C++ reussie</li>
-<li>Mette de la branche C++ vers Master et création d'une nouvelle branche GUI pour l'interface graphique en C++</li></ul>
+<li>Traduction en C++ des Pokemons</li>
+<li>Merge de la branche C++ vers Master et création d'une nouvelle branche GUI pour l'interface graphique en C++</li></ul>
 <h3>6 - 10 Fevrier 2017</h3>
 <ul><li>Fin de la traduction des composants en C++. Il ne manque plus qu'a ajouter des elements (items, attaques, pokémon) et a compiler</li>
 <li>Ajout de la version compilé du Regimys.jar alpha 0.07.1</li></ul>
