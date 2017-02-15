@@ -10,6 +10,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3>13 - 14 Fevrier 2017</h3>
+<ul><li>Avancement sur le GUI, surtout les dialogues</li></ul>
+<h3>13 - 14 Fevrier 2017</h3>
 <ul><li>Ajout de SDL, le moteur graphique du jeu</li>
 <li>Ajout du premier .exe du jeu, avec une image de Jlppc pendant l'intro</li></ul>
 <h3>11 - 12 Fevrier 2017</h3>
