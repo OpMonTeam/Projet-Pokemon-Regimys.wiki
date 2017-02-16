@@ -46,14 +46,14 @@
   </TR> 
  <TR> 
  <TD> alpha 0.5 </TD> 
- <TD> ?</TD> 
  <TD> ? 2018</TD> 
+ <TD> ? </TD> 
  <TD> Ajout jusqu'a Insectice </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.6 </TD> 
- <TD> ?</TD> 
  <TD> ? 2018</TD> 
+ <TD> ? </TD> 
  <TD> Ajout jusqu'a Aquarella voire Posur </TD>
   </TR> 
  <TR> 
