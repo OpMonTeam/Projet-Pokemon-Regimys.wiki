@@ -9,7 +9,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
-<h3>15 Fevrier 2017</h3>
+<h3>16 Fevrier 2017</h3>
 <ul><li>Fusion des branches GUI et Master</li>
 <li>Passage en Alpha 0.08 avec comme principal ajout : le passage en Interface Graphique (GUI)<li></ul>
 <h3>15 Fevrier 2017</h3>
