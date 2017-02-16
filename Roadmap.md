@@ -18,7 +18,7 @@
  <TD> alpha 0.09 </TD> 
  <TD> Avril-Mai 2017</TD> 
  <TD> ? </TD> 
- <TD> Ajout du speech de départ. Ajout de la possibilite de faire un combat graphique, avec choix du Pokemon etc</TD>
+ <TD> Ajout du speech de départ. Ajout de la possibilité de faire un combat graphique, avec choix du Pokemon etc</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.1 </TD> 
@@ -34,7 +34,7 @@
   </TR> 
  <TR> 
  <TD> alpha 0.3 </TD> 
- <TD> ?</TD> 
+ <TD> Fin 2017</TD> 
  <TD> ? </TD> 
  <TD> Fin du travail sur toute l'île Euvi, avec combat contre dresseurs, forêt d'Euvi et première arène</TD>
   </TR> 
@@ -47,13 +47,13 @@
  <TR> 
  <TD> alpha 0.5 </TD> 
  <TD> ?</TD> 
- <TD> ? </TD> 
+ <TD> ? 2018</TD> 
  <TD> Ajout jusqu'a Insectice </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.6 </TD> 
  <TD> ?</TD> 
- <TD> ? </TD> 
+ <TD> ? 2018</TD> 
  <TD> Ajout jusqu'a Aquarella voire Posur </TD>
   </TR> 
  <TR> 
