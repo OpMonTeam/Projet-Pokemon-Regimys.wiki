@@ -8,6 +8,12 @@
  <TH>Changelog de la version (nouveautes et corrections) </TH> 
  
   </TR> 
+<TR> 
+ <TD> alpha 0.07 </TD> 
+ <TD> Decembre 2016</TD> 
+ <TD> 26 Novembre 2016 </TD> 
+ <TD> Ajout des Pokemons de la 1G et 2G, correctiosn des bugs d'accents, gestion des items en combats,annonce des niveaux en debut de combats, gestions des dresseurs </TD>
+  </TR> 
   <TR> 
  <TD> alpha 0.08 </TD> 
  <TD> Fevrier 2017</TD> 
