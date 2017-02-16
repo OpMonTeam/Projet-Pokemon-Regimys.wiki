@@ -11,7 +11,7 @@
   <TR> 
  <TD> alpha 0.08 </TD> 
  <TD> Fevrier 2017</TD> 
- <TD> ? </TD> 
+ <TD> 16 Fevrier 2017 </TD> 
  <TD> Passage en GUI et scene d'intro avec un début de dialogue </TD>
   </TR> 
  <TR> 
