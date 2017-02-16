@@ -22,13 +22,13 @@
   </TR> 
  <TR> 
  <TD> alpha 0.09 </TD> 
- <TD> Avril-Mai 2017</TD> 
+ <TD> Mai 2017</TD> 
  <TD> ? </TD> 
  <TD> Ajout du speech de départ. Ajout de la possibilité de faire un combat graphique, avec choix du Pokemon etc</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.1 </TD> 
- <TD> Fin Mai 2017</TD> 
+ <TD> Juin 2017</TD> 
  <TD> ? </TD> 
  <TD> Ajout de sons, probablement launcher et amelioration des combats</TD>
   </TR> 
