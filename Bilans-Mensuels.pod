@@ -3,6 +3,15 @@
 <h1>Bilans Mensuels</h1>
 Cette page regroupe les bilans de developpement mensuels
 <br/>
+<h2>[BILAN DE MI MOIS] du 1 au 17 Fevrier</h2>
+<h3>Résumé du travail accompli :</h3>
+Le jeu a été transfiguré du langage Java au langage C++, et la version Alpha 0.08 est sortie
+<h3>Récapitulatif des changements</h3>
+<ul><li>Jeu maintenant en C++, cela va permettre plusieurs bons points comme de meilleurs performances et un moteur graphique plus abouti : SDL</li>
+<li>La version ALpha 0.08 est sortie, c'est une version très primitive car il n'y a pas de jeu, seulement un dialogue avec Jlppc, on pourra combattre à partir de la prochaine version.</li>
+</h3>
+<h3>Et après ?</h3>
+Le jeu va avancer beaucoup plus vite, en effet, tout est maintenant près, le jeu est codé, le moteur graphique près, les tests sont fait, il ne reste plus qu'a créer le jeu, le système de combat en graphique, le déplacement du personnes, les villes, l'histoire, les évenements...
 <h2>[BILAN DE FIN DE MOIS] du 13 au 30 janvier</h2>
 <h3>Résumé du travail accompli... OU PAS.</h3>
 En effet, il est très difficile de récapituler le travail accompli pendant cette periode, cause aux changements de grande envergure dans le code du jeu. Alors...
