@@ -10,7 +10,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3>18 - 25 Fevrier 2017</h3>
-<ul><li>Corrections de bugs et avancement sur le GUI</li>
+<ul><li>Corrections de bugs</li>
+<li>Avancement sur le GUI (avancement testable sur le site Regimys.tk)</li>
 <li>AJout du fond pour l'entrée du nom pendant l'intro du jeu</li></ul>
 <h3>17 Fevrier 2017</h3>
 <ul><li>Corrections de bugs</li>
