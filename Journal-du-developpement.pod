@@ -9,7 +9,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
-<h3>18 - 25 Fevrier 2017</h3>
+<h3>24 - 26 Fevrier 2017</h3>
+<ul><li>Ajout de plusieurs musiques et bruitages</li>
+<li>Ajout de la fonctionnalité de son dans le jeu</li>
+<li>Ajout de l'entrée du nom du rival</li></ul>
+<h3>18 - 23 Fevrier 2017</h3>
 <ul><li>Corrections de bugs</li>
 <li>Avancement sur le GUI (avancement testable sur le site Regimys.tk)</li>
 <li>AJout de l'entrée du nom pendant l'intro du jeu</li></ul>
