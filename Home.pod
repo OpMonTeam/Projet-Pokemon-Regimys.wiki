@@ -42,6 +42,7 @@ Je ne vous oblige pas à la suivre, mais c'est surtout pour que vous compreniez 
     <li>JustUse->Class : Indique que la methode virtuelle pure visée ne sert pas pour toutes les classes filles, Class étant le nom de celles l'utilisant</li>
     <li>Useless : Indique que l'élément est inutile</li>
     <li>Deprecated->Use : Indique que l'élément est déprécié et qu'il faut plutot utiliser "Use"</li>
+    <li>Final : Indique que la classe ne doit pas être héritée ou que la methode ne doit pas être redéfinie</li>
 </ul>
 <li>Toutes mes variables dans des énumérations sont public, mais sont final. (Donc pas de getters)</li>
 <li>D'ailleurs, je n'utilise pas les énumérations en C++, que je trouve peu pratiques, j'utilise donc la bonne vieille méthode, je mets des const int dans un namespace</li>
