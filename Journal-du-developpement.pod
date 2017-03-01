@@ -9,6 +9,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>27 - 28 Fevrier 2017</h3>
+<ul><li>Corrections en modifications mineurs</li>
+<li>Ajout du fond de dialogues pour le choix</li></ul>
 <h3>24 - 26 Fevrier 2017</h3>
 <ul><li>Ajout de plusieurs musiques et bruitages</li>
 <li>Ajout de la fonctionnalité de son dans le jeu</li>
